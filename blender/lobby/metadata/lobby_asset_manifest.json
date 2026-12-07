@@ -1,0 +1,3680 @@
+{
+  "lobby": "NØX EXPRESS — Night Shift Terminal",
+  "meters_per_stud": 0.28,
+  "assets": [
+    {
+      "name": "01_EXTERIOR",
+      "file": "blender/lobby/exports/01_EXTERIOR.fbx",
+      "source": "01_EXTERIOR",
+      "units": "meters",
+      "placement_origin_m": [
+        0,
+        0,
+        0
+      ],
+      "dimensions_m": [
+        120.0,
+        116.0,
+        9.015
+      ],
+      "triangles": 7176,
+      "parts": [
+        {
+          "object": "SM_Yard_WetPavement",
+          "materials": [
+            "MAT_Terminal_WetRoad",
+            "MAT_Terminal_Deck"
+          ],
+          "source_triangles": 36,
+          "export_triangles": 36
+        },
+        {
+          "object": "SM_MainEntrance_CanopyAndSecurityFence",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Concrete",
+            "MAT_Terminal_SafetyYellow",
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 5452,
+          "export_triangles": 5452
+        },
+        {
+          "object": "SIGN_ExteriorNOX",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 205,
+          "export_triangles": 844
+        },
+        {
+          "object": "SIGN_ExteriorDivision",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 195,
+          "export_triangles": 844
+        }
+      ],
+      "bytes": 173868,
+      "status": "exported"
+    },
+    {
+      "name": "02_ARCHITECTURE",
+      "file": "blender/lobby/exports/02_ARCHITECTURE.fbx",
+      "source": "02_ARCHITECTURE",
+      "units": "meters",
+      "placement_origin_m": [
+        0,
+        0,
+        0
+      ],
+      "dimensions_m": [
+        67.95,
+        50.84,
+        9.005
+      ],
+      "triangles": 6444,
+      "parts": [
+        {
+          "object": "SM_Concourse_Foundation",
+          "materials": [
+            "MAT_Terminal_Deck",
+            "MAT_Terminal_Terrazzo",
+            "MAT_Terminal_BlackTile"
+          ],
+          "source_triangles": 96,
+          "export_triangles": 96
+        },
+        {
+          "object": "SM_SouthFacade_Structure",
+          "materials": [
+            "MAT_Terminal_Concrete"
+          ],
+          "source_triangles": 180,
+          "export_triangles": 180
+        },
+        {
+          "object": "SM_SouthFacade_Trim",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_DarkGlass",
+            "MAT_Terminal_BlackTile"
+          ],
+          "source_triangles": 888,
+          "export_triangles": 888
+        },
+        {
+          "object": "SM_NorthTruckFacade_Structure",
+          "materials": [
+            "MAT_Terminal_Concrete"
+          ],
+          "source_triangles": 108,
+          "export_triangles": 108
+        },
+        {
+          "object": "SM_NorthTruckFacade_Trim",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_BlackTile"
+          ],
+          "source_triangles": 372,
+          "export_triangles": 372
+        },
+        {
+          "object": "SM_WestOuterFacade_Structure",
+          "materials": [
+            "MAT_Terminal_Concrete"
+          ],
+          "source_triangles": 120,
+          "export_triangles": 120
+        },
+        {
+          "object": "SM_WestOuterFacade_Trim",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_DarkGlass",
+            "MAT_Terminal_BlackTile"
+          ],
+          "source_triangles": 732,
+          "export_triangles": 732
+        },
+        {
+          "object": "SM_EastOuterFacade_Structure",
+          "materials": [
+            "MAT_Terminal_Concrete"
+          ],
+          "source_triangles": 120,
+          "export_triangles": 120
+        },
+        {
+          "object": "SM_EastOuterFacade_Trim",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_DarkGlass",
+            "MAT_Terminal_BlackTile"
+          ],
+          "source_triangles": 732,
+          "export_triangles": 732
+        },
+        {
+          "object": "SM_WestCorridorDoors_Structure",
+          "materials": [
+            "MAT_Terminal_Concrete"
+          ],
+          "source_triangles": 60,
+          "export_triangles": 60
+        },
+        {
+          "object": "SM_WestCorridorDoors_Trim",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_BlackTile"
+          ],
+          "source_triangles": 168,
+          "export_triangles": 168
+        },
+        {
+          "object": "SM_WestWingPartition_Structure",
+          "materials": [
+            "MAT_Terminal_Concrete"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "SM_WestWingPartition_Trim",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_BlackTile"
+          ],
+          "source_triangles": 96,
+          "export_triangles": 96
+        },
+        {
+          "object": "SM_WestWingNorth_Structure",
+          "materials": [
+            "MAT_Terminal_Concrete"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "SM_WestWingNorth_Trim",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_BlackTile"
+          ],
+          "source_triangles": 96,
+          "export_triangles": 96
+        },
+        {
+          "object": "SM_EastCorridorDoors_Structure",
+          "materials": [
+            "MAT_Terminal_Concrete"
+          ],
+          "source_triangles": 60,
+          "export_triangles": 60
+        },
+        {
+          "object": "SM_EastCorridorDoors_Trim",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_BlackTile"
+          ],
+          "source_triangles": 168,
+          "export_triangles": 168
+        },
+        {
+          "object": "SM_EastWingPartition_Structure",
+          "materials": [
+            "MAT_Terminal_Concrete"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "SM_EastWingPartition_Trim",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_BlackTile"
+          ],
+          "source_triangles": 96,
+          "export_triangles": 96
+        },
+        {
+          "object": "SM_EastWingNorth_Structure",
+          "materials": [
+            "MAT_Terminal_Concrete"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "SM_EastWingNorth_Trim",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_BlackTile"
+          ],
+          "source_triangles": 96,
+          "export_triangles": 96
+        },
+        {
+          "object": "SM_WestHallDivider_Structure",
+          "materials": [
+            "MAT_Terminal_Concrete"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "SM_WestHallDivider_Trim",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_BlackTile"
+          ],
+          "source_triangles": 96,
+          "export_triangles": 96
+        },
+        {
+          "object": "SM_EastHallDivider_Structure",
+          "materials": [
+            "MAT_Terminal_Concrete"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "SM_EastHallDivider_Trim",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_BlackTile"
+          ],
+          "source_triangles": 96,
+          "export_triangles": 96
+        },
+        {
+          "object": "SM_Training_Entry_Structure",
+          "materials": [
+            "MAT_Terminal_Concrete"
+          ],
+          "source_triangles": 36,
+          "export_triangles": 36
+        },
+        {
+          "object": "SM_Training_Entry_Trim",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_BlackTile"
+          ],
+          "source_triangles": 108,
+          "export_triangles": 108
+        },
+        {
+          "object": "SM_BayAccessGates_Structure",
+          "materials": [
+            "MAT_Terminal_Concrete"
+          ],
+          "source_triangles": 108,
+          "export_triangles": 108
+        },
+        {
+          "object": "SM_BayAccessGates_Trim",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_BlackTile"
+          ],
+          "source_triangles": 372,
+          "export_triangles": 372
+        },
+        {
+          "object": "SM_GarageDivider_1_Structure",
+          "materials": [
+            "MAT_Terminal_Concrete"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "SM_GarageDivider_1_Trim",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_BlackTile"
+          ],
+          "source_triangles": 60,
+          "export_triangles": 60
+        },
+        {
+          "object": "SM_GarageDivider_2_Structure",
+          "materials": [
+            "MAT_Terminal_Concrete"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "SM_GarageDivider_2_Trim",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_BlackTile"
+          ],
+          "source_triangles": 60,
+          "export_triangles": 60
+        },
+        {
+          "object": "SM_GarageDivider_3_Structure",
+          "materials": [
+            "MAT_Terminal_Concrete"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "SM_GarageDivider_3_Trim",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_BlackTile"
+          ],
+          "source_triangles": 60,
+          "export_triangles": 60
+        },
+        {
+          "object": "SM_ConcreteColumns_AndSteelFlanges",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Concrete",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 432,
+          "export_triangles": 432
+        },
+        {
+          "object": "SM_Facade_Ventilation",
+          "materials": [
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 720,
+          "export_triangles": 720
+        }
+      ],
+      "bytes": 229020,
+      "status": "exported"
+    },
+    {
+      "name": "Roof_And_Ceilings",
+      "file": "blender/lobby/exports/Roof_And_Ceilings.fbx",
+      "source": "Roof_And_Ceilings",
+      "units": "meters",
+      "placement_origin_m": [
+        0,
+        0,
+        0
+      ],
+      "dimensions_m": [
+        68.04,
+        51.91,
+        4.52
+      ],
+      "triangles": 2796,
+      "parts": [
+        {
+          "object": "SM_Warehouse_RoofTrusses",
+          "materials": [
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 756,
+          "export_triangles": 756
+        },
+        {
+          "object": "SM_Roof_CladdingAndPlant",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 2040,
+          "export_triangles": 2040
+        }
+      ],
+      "bytes": 80812,
+      "status": "exported"
+    },
+    {
+      "name": "03_RECEPTION",
+      "file": "blender/lobby/exports/03_RECEPTION.fbx",
+      "source": "03_RECEPTION",
+      "units": "meters",
+      "placement_origin_m": [
+        0,
+        0,
+        0
+      ],
+      "dimensions_m": [
+        36.895,
+        14.723,
+        7.96
+      ],
+      "triangles": 9884,
+      "parts": [
+        {
+          "object": "SM_Reception_HeroDesk",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Wood"
+          ],
+          "source_triangles": 72,
+          "export_triangles": 72
+        },
+        {
+          "object": "SM_Reception_DeskFixturesAndBenches",
+          "materials": [
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_DarkGlass",
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_Cream",
+            "MAT_Terminal_Wood",
+            "MAT_Terminal_Canvas",
+            "MAT_Terminal_Box",
+            "MAT_Terminal_Olive"
+          ],
+          "source_triangles": 1120,
+          "export_triangles": 1120
+        },
+        {
+          "object": "SM_Reception_DispatchWayfinding",
+          "materials": [
+            "MAT_Terminal_SafetyYellow"
+          ],
+          "source_triangles": 144,
+          "export_triangles": 144
+        },
+        {
+          "object": "SIGN_DeskNOX",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 287,
+          "export_triangles": 1204
+        },
+        {
+          "object": "SM_CRT_ReceptionCRT",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_TransitWhite"
+          ],
+          "source_triangles": 756,
+          "export_triangles": 756
+        },
+        {
+          "object": "SCREEN_ReceptionCRT",
+          "materials": [
+            "MAT_Terminal_CrtGlass"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "SM_Reception_CourierChair",
+          "materials": [
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_Canvas"
+          ],
+          "source_triangles": 280,
+          "export_triangles": 280
+        },
+        {
+          "object": "SM_Reception_CCTV",
+          "materials": [
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Cream",
+            "MAT_Terminal_CrtGlass"
+          ],
+          "source_triangles": 96,
+          "export_triangles": 96
+        },
+        {
+          "object": "SM_Reception_CompanyMarquee",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 60,
+          "export_triangles": 60
+        },
+        {
+          "object": "SIGN_Reception_Company",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 205,
+          "export_triangles": 844
+        },
+        {
+          "object": "SIGN_Reception_Division",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 373,
+          "export_triangles": 1576
+        },
+        {
+          "object": "SM_Reception_Clock_0000",
+          "materials": [
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Cream",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Midnight"
+          ],
+          "source_triangles": 468,
+          "export_triangles": 468
+        },
+        {
+          "object": "SM_Notice_MissingCourier",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Midnight"
+          ],
+          "source_triangles": 36,
+          "export_triangles": 36
+        },
+        {
+          "object": "SIGN_MissingCourier",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 774,
+          "export_triangles": 3216
+        }
+      ],
+      "bytes": 258956,
+      "status": "exported"
+    },
+    {
+      "name": "04_DISPATCH_CORRIDOR",
+      "file": "blender/lobby/exports/04_DISPATCH_CORRIDOR.fbx",
+      "source": "04_DISPATCH_CORRIDOR",
+      "units": "meters",
+      "placement_origin_m": [
+        0,
+        0,
+        0
+      ],
+      "dimensions_m": [
+        31.644,
+        29.755,
+        7.199
+      ],
+      "triangles": 7992,
+      "parts": [
+        {
+          "object": "SM_Dispatch_MarkingsPipesAndSigns",
+          "materials": [
+            "MAT_Terminal_SafetyYellow",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 1352,
+          "export_triangles": 1352
+        },
+        {
+          "object": "SIGN_Dispatch_Bays0",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 239,
+          "export_triangles": 996
+        },
+        {
+          "object": "SIGN_Dispatch_Bays1",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 239,
+          "export_triangles": 996
+        },
+        {
+          "object": "SM_Notice_Wing0",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Midnight"
+          ],
+          "source_triangles": 36,
+          "export_triangles": 36
+        },
+        {
+          "object": "SIGN_Wing0",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 236,
+          "export_triangles": 992
+        },
+        {
+          "object": "SM_Notice_Wing1",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Midnight"
+          ],
+          "source_triangles": 36,
+          "export_triangles": 36
+        },
+        {
+          "object": "SIGN_Wing1",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 194,
+          "export_triangles": 796
+        },
+        {
+          "object": "SM_Notice_Wing2",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Midnight"
+          ],
+          "source_triangles": 36,
+          "export_triangles": 36
+        },
+        {
+          "object": "SIGN_Wing2",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 180,
+          "export_triangles": 768
+        },
+        {
+          "object": "SM_Notice_Wing3",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Midnight"
+          ],
+          "source_triangles": 36,
+          "export_triangles": 36
+        },
+        {
+          "object": "SIGN_Wing3",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 242,
+          "export_triangles": 1004
+        },
+        {
+          "object": "SM_Notice_Training",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Midnight"
+          ],
+          "source_triangles": 36,
+          "export_triangles": 36
+        },
+        {
+          "object": "SIGN_Training",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 196,
+          "export_triangles": 812
+        },
+        {
+          "object": "SM_Corridor_CCTV",
+          "materials": [
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Cream",
+            "MAT_Terminal_CrtGlass"
+          ],
+          "source_triangles": 96,
+          "export_triangles": 96
+        }
+      ],
+      "bytes": 205596,
+      "status": "exported"
+    },
+    {
+      "name": "Bay_01",
+      "file": "blender/lobby/exports/Bay_01.fbx",
+      "source": "Bay_01",
+      "units": "meters",
+      "placement_origin_m": [
+        0,
+        0,
+        0
+      ],
+      "dimensions_m": [
+        16.48,
+        16.035,
+        5.99
+      ],
+      "triangles": 5956,
+      "parts": [
+        {
+          "object": "SM_Bay01_PlatformAndDesk",
+          "materials": [
+            "MAT_Terminal_Deck",
+            "MAT_Terminal_Concrete",
+            "MAT_Terminal_Wood",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 120,
+          "export_triangles": 120
+        },
+        {
+          "object": "SIGN_Bay01_Crew1",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 26,
+          "export_triangles": 108
+        },
+        {
+          "object": "SIGN_Bay01_Crew2",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 48,
+          "export_triangles": 196
+        },
+        {
+          "object": "SIGN_Bay01_Crew3",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 61,
+          "export_triangles": 248
+        },
+        {
+          "object": "SIGN_Bay01_Crew4",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 39,
+          "export_triangles": 156
+        },
+        {
+          "object": "SM_Bay01_Tracks_RailsAndCargo",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Amber",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_EmergencyRed",
+            "MAT_Terminal_SafetyYellow",
+            "MAT_Terminal_BlackTile",
+            "MAT_Terminal_Box",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Cream",
+            "MAT_Terminal_CrtGlass"
+          ],
+          "source_triangles": 1704,
+          "export_triangles": 1704
+        },
+        {
+          "object": "MOV_Bay01_OverheadDoor",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_BlackTile"
+          ],
+          "source_triangles": 216,
+          "export_triangles": 216
+        },
+        {
+          "object": "SIGN_Bay01_Number_8",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 167,
+          "export_triangles": 696
+        },
+        {
+          "object": "SIGN_Bay01_Number_24",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 167,
+          "export_triangles": 696
+        },
+        {
+          "object": "SIGN_Bay01_Division",
+          "materials": [
+            "MAT_Terminal_Amber"
+          ],
+          "source_triangles": 254,
+          "export_triangles": 1048
+        },
+        {
+          "object": "SM_CRT_Bay01_CRT",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_TransitWhite"
+          ],
+          "source_triangles": 756,
+          "export_triangles": 756
+        },
+        {
+          "object": "SCREEN_Bay01_CRT",
+          "materials": [
+            "MAT_Terminal_CrtGlass"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        }
+      ],
+      "bytes": 175324,
+      "status": "exported"
+    },
+    {
+      "name": "Bay_02",
+      "file": "blender/lobby/exports/Bay_02.fbx",
+      "source": "Bay_02",
+      "units": "meters",
+      "placement_origin_m": [
+        0,
+        0,
+        0
+      ],
+      "dimensions_m": [
+        16.48,
+        16.035,
+        5.99
+      ],
+      "triangles": 6016,
+      "parts": [
+        {
+          "object": "SM_Bay02_PlatformAndDesk",
+          "materials": [
+            "MAT_Terminal_Deck",
+            "MAT_Terminal_Concrete",
+            "MAT_Terminal_Wood",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 132,
+          "export_triangles": 132
+        },
+        {
+          "object": "SIGN_Bay02_Crew1",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 26,
+          "export_triangles": 108
+        },
+        {
+          "object": "SIGN_Bay02_Crew2",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 48,
+          "export_triangles": 196
+        },
+        {
+          "object": "SIGN_Bay02_Crew3",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 61,
+          "export_triangles": 248
+        },
+        {
+          "object": "SIGN_Bay02_Crew4",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 39,
+          "export_triangles": 156
+        },
+        {
+          "object": "SM_Bay02_Tracks_RailsAndCargo",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_MutedCyan",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_EmergencyRed",
+            "MAT_Terminal_SafetyYellow",
+            "MAT_Terminal_BlackTile",
+            "MAT_Terminal_Box",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Cream",
+            "MAT_Terminal_CrtGlass"
+          ],
+          "source_triangles": 1704,
+          "export_triangles": 1704
+        },
+        {
+          "object": "MOV_Bay02_OverheadDoor",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_BlackTile"
+          ],
+          "source_triangles": 216,
+          "export_triangles": 216
+        },
+        {
+          "object": "SIGN_Bay02_Number_8",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 189,
+          "export_triangles": 784
+        },
+        {
+          "object": "SIGN_Bay02_Number_24",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 189,
+          "export_triangles": 784
+        },
+        {
+          "object": "SIGN_Bay02_Division",
+          "materials": [
+            "MAT_Terminal_MutedCyan"
+          ],
+          "source_triangles": 220,
+          "export_triangles": 920
+        },
+        {
+          "object": "SM_CRT_Bay02_CRT",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_TransitWhite"
+          ],
+          "source_triangles": 756,
+          "export_triangles": 756
+        },
+        {
+          "object": "SCREEN_Bay02_CRT",
+          "materials": [
+            "MAT_Terminal_CrtGlass"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        }
+      ],
+      "bytes": 177196,
+      "status": "exported"
+    },
+    {
+      "name": "Bay_03",
+      "file": "blender/lobby/exports/Bay_03.fbx",
+      "source": "Bay_03",
+      "units": "meters",
+      "placement_origin_m": [
+        0,
+        0,
+        0
+      ],
+      "dimensions_m": [
+        16.48,
+        16.035,
+        5.99
+      ],
+      "triangles": 6104,
+      "parts": [
+        {
+          "object": "SM_Bay03_PlatformAndDesk",
+          "materials": [
+            "MAT_Terminal_Deck",
+            "MAT_Terminal_Concrete",
+            "MAT_Terminal_Wood",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 132,
+          "export_triangles": 132
+        },
+        {
+          "object": "SIGN_Bay03_Crew1",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 26,
+          "export_triangles": 108
+        },
+        {
+          "object": "SIGN_Bay03_Crew2",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 48,
+          "export_triangles": 196
+        },
+        {
+          "object": "SIGN_Bay03_Crew3",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 61,
+          "export_triangles": 248
+        },
+        {
+          "object": "SIGN_Bay03_Crew4",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 39,
+          "export_triangles": 156
+        },
+        {
+          "object": "SM_Bay03_Tracks_RailsAndCargo",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_SafetyYellow",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_EmergencyRed",
+            "MAT_Terminal_BlackTile",
+            "MAT_Terminal_Box",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Cream",
+            "MAT_Terminal_CrtGlass"
+          ],
+          "source_triangles": 1704,
+          "export_triangles": 1704
+        },
+        {
+          "object": "MOV_Bay03_OverheadDoor",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_BlackTile"
+          ],
+          "source_triangles": 216,
+          "export_triangles": 216
+        },
+        {
+          "object": "SIGN_Bay03_Number_8",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 202,
+          "export_triangles": 836
+        },
+        {
+          "object": "SIGN_Bay03_Number_24",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 202,
+          "export_triangles": 836
+        },
+        {
+          "object": "SIGN_Bay03_Division",
+          "materials": [
+            "MAT_Terminal_SafetyYellow"
+          ],
+          "source_triangles": 219,
+          "export_triangles": 904
+        },
+        {
+          "object": "SM_CRT_Bay03_CRT",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_TransitWhite"
+          ],
+          "source_triangles": 756,
+          "export_triangles": 756
+        },
+        {
+          "object": "SCREEN_Bay03_CRT",
+          "materials": [
+            "MAT_Terminal_CrtGlass"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        }
+      ],
+      "bytes": 178732,
+      "status": "exported"
+    },
+    {
+      "name": "Bay_04",
+      "file": "blender/lobby/exports/Bay_04.fbx",
+      "source": "Bay_04",
+      "units": "meters",
+      "placement_origin_m": [
+        0,
+        0,
+        0
+      ],
+      "dimensions_m": [
+        16.48,
+        16.035,
+        5.99
+      ],
+      "triangles": 6208,
+      "parts": [
+        {
+          "object": "SM_Bay04_PlatformAndDesk",
+          "materials": [
+            "MAT_Terminal_Deck",
+            "MAT_Terminal_Concrete",
+            "MAT_Terminal_Wood",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 120,
+          "export_triangles": 120
+        },
+        {
+          "object": "SIGN_Bay04_Crew1",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 26,
+          "export_triangles": 108
+        },
+        {
+          "object": "SIGN_Bay04_Crew2",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 48,
+          "export_triangles": 196
+        },
+        {
+          "object": "SIGN_Bay04_Crew3",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 61,
+          "export_triangles": 248
+        },
+        {
+          "object": "SIGN_Bay04_Crew4",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 39,
+          "export_triangles": 156
+        },
+        {
+          "object": "SM_Bay04_Tracks_RailsAndCargo",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_EmergencyRed",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_SafetyYellow",
+            "MAT_Terminal_BlackTile",
+            "MAT_Terminal_Box",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Cream",
+            "MAT_Terminal_CrtGlass"
+          ],
+          "source_triangles": 1704,
+          "export_triangles": 1704
+        },
+        {
+          "object": "MOV_Bay04_OverheadDoor",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_BlackTile"
+          ],
+          "source_triangles": 216,
+          "export_triangles": 216
+        },
+        {
+          "object": "SIGN_Bay04_Number_8",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 180,
+          "export_triangles": 744
+        },
+        {
+          "object": "SIGN_Bay04_Number_24",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 180,
+          "export_triangles": 744
+        },
+        {
+          "object": "SIGN_Bay04_Division",
+          "materials": [
+            "MAT_Terminal_EmergencyRed"
+          ],
+          "source_triangles": 289,
+          "export_triangles": 1204
+        },
+        {
+          "object": "SM_CRT_Bay04_CRT",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_TransitWhite"
+          ],
+          "source_triangles": 756,
+          "export_triangles": 756
+        },
+        {
+          "object": "SCREEN_Bay04_CRT",
+          "materials": [
+            "MAT_Terminal_CrtGlass"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        }
+      ],
+      "bytes": 178156,
+      "status": "exported"
+    },
+    {
+      "name": "06_VEHICLES",
+      "file": "blender/lobby/exports/06_VEHICLES.fbx",
+      "source": "06_VEHICLES",
+      "units": "meters",
+      "placement_origin_m": [
+        0,
+        0,
+        0
+      ],
+      "dimensions_m": [
+        52.852,
+        4.64,
+        2.136
+      ],
+      "triangles": 17824,
+      "parts": [
+        {
+          "object": "SM_Van_Chassis_Bay01",
+          "materials": [
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_DarkGlass",
+            "MAT_Terminal_CrtGlass",
+            "MAT_Terminal_Cream",
+            "MAT_Terminal_Amber"
+          ],
+          "source_triangles": 204,
+          "export_triangles": 204
+        },
+        {
+          "object": "SM_Van_CreamEnvelope_Bay01",
+          "materials": [
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_DarkGlass"
+          ],
+          "source_triangles": 156,
+          "export_triangles": 156
+        },
+        {
+          "object": "SM_Van_Cabin_Bay01",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Canvas",
+            "MAT_Terminal_Box",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Cream",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 300,
+          "export_triangles": 300
+        },
+        {
+          "object": "MOV_Van_FrontDoor_-1_Bay01",
+          "materials": [
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_DarkGlass",
+            "MAT_Terminal_Amber",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 48,
+          "export_triangles": 48
+        },
+        {
+          "object": "MOV_Van_RearDoor_-1_Bay01",
+          "materials": [
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 24,
+          "export_triangles": 24
+        },
+        {
+          "object": "MOV_Van_WheelFront_-1_Bay01",
+          "materials": [
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 404,
+          "export_triangles": 404
+        },
+        {
+          "object": "MOV_Van_WheelRear_-1_Bay01",
+          "materials": [
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 404,
+          "export_triangles": 404
+        },
+        {
+          "object": "MOV_Van_FrontDoor_+1_Bay01",
+          "materials": [
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_DarkGlass",
+            "MAT_Terminal_Amber",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 48,
+          "export_triangles": 48
+        },
+        {
+          "object": "MOV_Van_RearDoor_+1_Bay01",
+          "materials": [
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 24,
+          "export_triangles": 24
+        },
+        {
+          "object": "MOV_Van_WheelFront_+1_Bay01",
+          "materials": [
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 404,
+          "export_triangles": 404
+        },
+        {
+          "object": "MOV_Van_WheelRear_+1_Bay01",
+          "materials": [
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 404,
+          "export_triangles": 404
+        },
+        {
+          "object": "MOV_Van_SlidingDoor_Bay01",
+          "materials": [
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_DarkGlass",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Amber"
+          ],
+          "source_triangles": 48,
+          "export_triangles": 48
+        },
+        {
+          "object": "MOV_Van_SteeringWheel_Bay01",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 252,
+          "export_triangles": 252
+        },
+        {
+          "object": "MOV_Van_Headlight_-1_Bay01",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "MOV_Van_BrakeLight_-1_Bay01",
+          "materials": [
+            "MAT_Terminal_EmergencyRed"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "MOV_Van_Headlight_+1_Bay01",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "MOV_Van_BrakeLight_+1_Bay01",
+          "materials": [
+            "MAT_Terminal_EmergencyRed"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "SIGN_VanNOX_Bay01L",
+          "materials": [
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 205,
+          "export_triangles": 844
+        },
+        {
+          "object": "SIGN_VanNOX_Bay01R",
+          "materials": [
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 205,
+          "export_triangles": 844
+        },
+        {
+          "object": "SM_Van_Chassis_Bay02",
+          "materials": [
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_DarkGlass",
+            "MAT_Terminal_CrtGlass",
+            "MAT_Terminal_Cream",
+            "MAT_Terminal_Amber"
+          ],
+          "source_triangles": 204,
+          "export_triangles": 204
+        },
+        {
+          "object": "SM_Van_CreamEnvelope_Bay02",
+          "materials": [
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_DarkGlass"
+          ],
+          "source_triangles": 156,
+          "export_triangles": 156
+        },
+        {
+          "object": "SM_Van_Cabin_Bay02",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Canvas",
+            "MAT_Terminal_Box",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Cream",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 300,
+          "export_triangles": 300
+        },
+        {
+          "object": "MOV_Van_FrontDoor_-1_Bay02",
+          "materials": [
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_DarkGlass",
+            "MAT_Terminal_Amber",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 48,
+          "export_triangles": 48
+        },
+        {
+          "object": "MOV_Van_RearDoor_-1_Bay02",
+          "materials": [
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 24,
+          "export_triangles": 24
+        },
+        {
+          "object": "MOV_Van_WheelFront_-1_Bay02",
+          "materials": [
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 404,
+          "export_triangles": 404
+        },
+        {
+          "object": "MOV_Van_WheelRear_-1_Bay02",
+          "materials": [
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 404,
+          "export_triangles": 404
+        },
+        {
+          "object": "MOV_Van_FrontDoor_+1_Bay02",
+          "materials": [
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_DarkGlass",
+            "MAT_Terminal_Amber",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 48,
+          "export_triangles": 48
+        },
+        {
+          "object": "MOV_Van_RearDoor_+1_Bay02",
+          "materials": [
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 24,
+          "export_triangles": 24
+        },
+        {
+          "object": "MOV_Van_WheelFront_+1_Bay02",
+          "materials": [
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 404,
+          "export_triangles": 404
+        },
+        {
+          "object": "MOV_Van_WheelRear_+1_Bay02",
+          "materials": [
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 404,
+          "export_triangles": 404
+        },
+        {
+          "object": "MOV_Van_SlidingDoor_Bay02",
+          "materials": [
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_DarkGlass",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Amber"
+          ],
+          "source_triangles": 48,
+          "export_triangles": 48
+        },
+        {
+          "object": "MOV_Van_SteeringWheel_Bay02",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 252,
+          "export_triangles": 252
+        },
+        {
+          "object": "MOV_Van_Headlight_-1_Bay02",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "MOV_Van_BrakeLight_-1_Bay02",
+          "materials": [
+            "MAT_Terminal_EmergencyRed"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "MOV_Van_Headlight_+1_Bay02",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "MOV_Van_BrakeLight_+1_Bay02",
+          "materials": [
+            "MAT_Terminal_EmergencyRed"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "SIGN_VanNOX_Bay02L",
+          "materials": [
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 205,
+          "export_triangles": 844
+        },
+        {
+          "object": "SIGN_VanNOX_Bay02R",
+          "materials": [
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 205,
+          "export_triangles": 844
+        },
+        {
+          "object": "SM_Van_Chassis_Bay03",
+          "materials": [
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_DarkGlass",
+            "MAT_Terminal_CrtGlass",
+            "MAT_Terminal_Cream",
+            "MAT_Terminal_Amber"
+          ],
+          "source_triangles": 204,
+          "export_triangles": 204
+        },
+        {
+          "object": "SM_Van_CreamEnvelope_Bay03",
+          "materials": [
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_DarkGlass"
+          ],
+          "source_triangles": 156,
+          "export_triangles": 156
+        },
+        {
+          "object": "SM_Van_Cabin_Bay03",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Canvas",
+            "MAT_Terminal_Box",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Cream",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 300,
+          "export_triangles": 300
+        },
+        {
+          "object": "MOV_Van_FrontDoor_-1_Bay03",
+          "materials": [
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_DarkGlass",
+            "MAT_Terminal_Amber",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 48,
+          "export_triangles": 48
+        },
+        {
+          "object": "MOV_Van_RearDoor_-1_Bay03",
+          "materials": [
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 24,
+          "export_triangles": 24
+        },
+        {
+          "object": "MOV_Van_WheelFront_-1_Bay03",
+          "materials": [
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 404,
+          "export_triangles": 404
+        },
+        {
+          "object": "MOV_Van_WheelRear_-1_Bay03",
+          "materials": [
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 404,
+          "export_triangles": 404
+        },
+        {
+          "object": "MOV_Van_FrontDoor_+1_Bay03",
+          "materials": [
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_DarkGlass",
+            "MAT_Terminal_Amber",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 48,
+          "export_triangles": 48
+        },
+        {
+          "object": "MOV_Van_RearDoor_+1_Bay03",
+          "materials": [
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 24,
+          "export_triangles": 24
+        },
+        {
+          "object": "MOV_Van_WheelFront_+1_Bay03",
+          "materials": [
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 404,
+          "export_triangles": 404
+        },
+        {
+          "object": "MOV_Van_WheelRear_+1_Bay03",
+          "materials": [
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 404,
+          "export_triangles": 404
+        },
+        {
+          "object": "MOV_Van_SlidingDoor_Bay03",
+          "materials": [
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_DarkGlass",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Amber"
+          ],
+          "source_triangles": 48,
+          "export_triangles": 48
+        },
+        {
+          "object": "MOV_Van_SteeringWheel_Bay03",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 252,
+          "export_triangles": 252
+        },
+        {
+          "object": "MOV_Van_Headlight_-1_Bay03",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "MOV_Van_BrakeLight_-1_Bay03",
+          "materials": [
+            "MAT_Terminal_EmergencyRed"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "MOV_Van_Headlight_+1_Bay03",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "MOV_Van_BrakeLight_+1_Bay03",
+          "materials": [
+            "MAT_Terminal_EmergencyRed"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "SIGN_VanNOX_Bay03L",
+          "materials": [
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 205,
+          "export_triangles": 844
+        },
+        {
+          "object": "SIGN_VanNOX_Bay03R",
+          "materials": [
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 205,
+          "export_triangles": 844
+        },
+        {
+          "object": "SM_Van_Chassis_Bay04",
+          "materials": [
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_DarkGlass",
+            "MAT_Terminal_CrtGlass",
+            "MAT_Terminal_Cream",
+            "MAT_Terminal_Amber"
+          ],
+          "source_triangles": 204,
+          "export_triangles": 204
+        },
+        {
+          "object": "SM_Van_CreamEnvelope_Bay04",
+          "materials": [
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_DarkGlass"
+          ],
+          "source_triangles": 156,
+          "export_triangles": 156
+        },
+        {
+          "object": "SM_Van_Cabin_Bay04",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Canvas",
+            "MAT_Terminal_Box",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Cream",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 300,
+          "export_triangles": 300
+        },
+        {
+          "object": "MOV_Van_FrontDoor_-1_Bay04",
+          "materials": [
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_DarkGlass",
+            "MAT_Terminal_Amber",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 48,
+          "export_triangles": 48
+        },
+        {
+          "object": "MOV_Van_RearDoor_-1_Bay04",
+          "materials": [
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 24,
+          "export_triangles": 24
+        },
+        {
+          "object": "MOV_Van_WheelFront_-1_Bay04",
+          "materials": [
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 404,
+          "export_triangles": 404
+        },
+        {
+          "object": "MOV_Van_WheelRear_-1_Bay04",
+          "materials": [
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 404,
+          "export_triangles": 404
+        },
+        {
+          "object": "MOV_Van_FrontDoor_+1_Bay04",
+          "materials": [
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_DarkGlass",
+            "MAT_Terminal_Amber",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 48,
+          "export_triangles": 48
+        },
+        {
+          "object": "MOV_Van_RearDoor_+1_Bay04",
+          "materials": [
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 24,
+          "export_triangles": 24
+        },
+        {
+          "object": "MOV_Van_WheelFront_+1_Bay04",
+          "materials": [
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 404,
+          "export_triangles": 404
+        },
+        {
+          "object": "MOV_Van_WheelRear_+1_Bay04",
+          "materials": [
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 404,
+          "export_triangles": 404
+        },
+        {
+          "object": "MOV_Van_SlidingDoor_Bay04",
+          "materials": [
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_DarkGlass",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Amber"
+          ],
+          "source_triangles": 48,
+          "export_triangles": 48
+        },
+        {
+          "object": "MOV_Van_SteeringWheel_Bay04",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 252,
+          "export_triangles": 252
+        },
+        {
+          "object": "MOV_Van_Headlight_-1_Bay04",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "MOV_Van_BrakeLight_-1_Bay04",
+          "materials": [
+            "MAT_Terminal_EmergencyRed"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "MOV_Van_Headlight_+1_Bay04",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "MOV_Van_BrakeLight_+1_Bay04",
+          "materials": [
+            "MAT_Terminal_EmergencyRed"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "SIGN_VanNOX_Bay04L",
+          "materials": [
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 205,
+          "export_triangles": 844
+        },
+        {
+          "object": "SIGN_VanNOX_Bay04R",
+          "materials": [
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 205,
+          "export_triangles": 844
+        }
+      ],
+      "bytes": 631724,
+      "status": "exported"
+    },
+    {
+      "name": "07_SUPPLY_STORE",
+      "file": "blender/lobby/exports/07_SUPPLY_STORE.fbx",
+      "source": "07_SUPPLY_STORE",
+      "units": "meters",
+      "placement_origin_m": [
+        0,
+        0,
+        0
+      ],
+      "dimensions_m": [
+        17.605,
+        7.035,
+        2.695
+      ],
+      "triangles": 3864,
+      "parts": [
+        {
+          "object": "SM_Supply_EquipmentCounterAndUniformRack",
+          "materials": [
+            "MAT_Terminal_Wood",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_DarkGlass",
+            "MAT_Terminal_Olive",
+            "MAT_Terminal_Amber",
+            "MAT_Terminal_Canvas"
+          ],
+          "source_triangles": 480,
+          "export_triangles": 480
+        },
+        {
+          "object": "SM_SupplyDisplay_Flashlight",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_DarkGlass",
+            "MAT_Terminal_Amber"
+          ],
+          "source_triangles": 288,
+          "export_triangles": 288
+        },
+        {
+          "object": "SIGN_Flashlight",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 113,
+          "export_triangles": 488
+        },
+        {
+          "object": "SM_SupplyDisplay_Radio",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_CrtGlass"
+          ],
+          "source_triangles": 72,
+          "export_triangles": 72
+        },
+        {
+          "object": "SIGN_Radio",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 86,
+          "export_triangles": 348
+        },
+        {
+          "object": "SM_SupplyDisplay_Scanner",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_CrtGlass",
+            "MAT_Terminal_Amber"
+          ],
+          "source_triangles": 72,
+          "export_triangles": 72
+        },
+        {
+          "object": "SIGN_Scanner",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 122,
+          "export_triangles": 508
+        },
+        {
+          "object": "SM_SupplyStock_0",
+          "materials": [
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Box",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 420,
+          "export_triangles": 420
+        },
+        {
+          "object": "SM_SupplyStock_1",
+          "materials": [
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Box",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 420,
+          "export_triangles": 420
+        },
+        {
+          "object": "SM_CRT_SupplyCRT",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_TransitWhite"
+          ],
+          "source_triangles": 756,
+          "export_triangles": 756
+        },
+        {
+          "object": "SCREEN_SupplyCRT",
+          "materials": [
+            "MAT_Terminal_CrtGlass"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        }
+      ],
+      "bytes": 132556,
+      "status": "exported"
+    },
+    {
+      "name": "08_LOCKER_ROOM",
+      "file": "blender/lobby/exports/08_LOCKER_ROOM.fbx",
+      "source": "08_LOCKER_ROOM",
+      "units": "meters",
+      "placement_origin_m": [
+        0,
+        0,
+        0
+      ],
+      "dimensions_m": [
+        17.625,
+        3.56,
+        3.916
+      ],
+      "triangles": 5880,
+      "parts": [
+        {
+          "object": "SIGN_Locker01",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 41,
+          "export_triangles": 172
+        },
+        {
+          "object": "SIGN_Locker02",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 63,
+          "export_triangles": 260
+        },
+        {
+          "object": "SIGN_Locker03",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 76,
+          "export_triangles": 312
+        },
+        {
+          "object": "SIGN_Locker04",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 54,
+          "export_triangles": 220
+        },
+        {
+          "object": "SIGN_Locker05",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 61,
+          "export_triangles": 252
+        },
+        {
+          "object": "MOV_Locker05",
+          "materials": [
+            "MAT_Terminal_Olive",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 60,
+          "export_triangles": 60
+        },
+        {
+          "object": "SIGN_Locker06",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 70,
+          "export_triangles": 284
+        },
+        {
+          "object": "SIGN_Locker07",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 43,
+          "export_triangles": 180
+        },
+        {
+          "object": "SIGN_Locker08",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 89,
+          "export_triangles": 356
+        },
+        {
+          "object": "SIGN_Locker09",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 73,
+          "export_triangles": 296
+        },
+        {
+          "object": "SIGN_Locker10",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 70,
+          "export_triangles": 288
+        },
+        {
+          "object": "MOV_Locker10",
+          "materials": [
+            "MAT_Terminal_Olive",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 60,
+          "export_triangles": 60
+        },
+        {
+          "object": "SIGN_Locker11",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 48,
+          "export_triangles": 204
+        },
+        {
+          "object": "SIGN_Locker12",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 70,
+          "export_triangles": 292
+        },
+        {
+          "object": "SM_LockerBank_BenchesAndMirror",
+          "materials": [
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Olive",
+            "MAT_Terminal_Wood",
+            "MAT_Terminal_Canvas",
+            "MAT_Terminal_Deck",
+            "MAT_Terminal_DarkGlass"
+          ],
+          "source_triangles": 1792,
+          "export_triangles": 1792
+        },
+        {
+          "object": "SM_CRT_IDStation",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_TransitWhite"
+          ],
+          "source_triangles": 756,
+          "export_triangles": 756
+        },
+        {
+          "object": "SCREEN_IDStation",
+          "materials": [
+            "MAT_Terminal_CrtGlass"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "SM_LockerIDCounter",
+          "materials": [
+            "MAT_Terminal_Wood",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 84,
+          "export_triangles": 84
+        }
+      ],
+      "bytes": 184268,
+      "status": "exported"
+    },
+    {
+      "name": "09_EVIDENCE_ARCHIVE",
+      "file": "blender/lobby/exports/09_EVIDENCE_ARCHIVE.fbx",
+      "source": "09_EVIDENCE_ARCHIVE",
+      "units": "meters",
+      "placement_origin_m": [
+        0,
+        0,
+        0
+      ],
+      "dimensions_m": [
+        16.971,
+        7.499,
+        2.9
+      ],
+      "triangles": 9396,
+      "parts": [
+        {
+          "object": "SM_ArchiveCabinet_00",
+          "materials": [
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 156,
+          "export_triangles": 156
+        },
+        {
+          "object": "SM_ArchiveCabinet_01",
+          "materials": [
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 156,
+          "export_triangles": 156
+        },
+        {
+          "object": "SM_ArchiveCabinet_02",
+          "materials": [
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 156,
+          "export_triangles": 156
+        },
+        {
+          "object": "SM_ArchiveCabinet_03",
+          "materials": [
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 156,
+          "export_triangles": 156
+        },
+        {
+          "object": "SM_ArchiveCabinet_04",
+          "materials": [
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 156,
+          "export_triangles": 156
+        },
+        {
+          "object": "SM_ArchiveCabinet_05",
+          "materials": [
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 156,
+          "export_triangles": 156
+        },
+        {
+          "object": "SM_ArchiveCabinet_06",
+          "materials": [
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 156,
+          "export_triangles": 156
+        },
+        {
+          "object": "SM_ArchiveCabinet_07",
+          "materials": [
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 156,
+          "export_triangles": 156
+        },
+        {
+          "object": "SM_ArchiveRecordRack_00",
+          "materials": [
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Box",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 420,
+          "export_triangles": 420
+        },
+        {
+          "object": "SM_ArchiveRecordRack_01",
+          "materials": [
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Box",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 420,
+          "export_triangles": 420
+        },
+        {
+          "object": "SM_ArchiveRecordRack_02",
+          "materials": [
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Box",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 420,
+          "export_triangles": 420
+        },
+        {
+          "object": "SM_Archive_SealedEvidence",
+          "materials": [
+            "MAT_Terminal_Wood",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_DarkGlass",
+            "MAT_Terminal_EmergencyRed",
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 332,
+          "export_triangles": 332
+        },
+        {
+          "object": "SM_CRT_EvidenceCRT",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_TransitWhite"
+          ],
+          "source_triangles": 756,
+          "export_triangles": 756
+        },
+        {
+          "object": "SCREEN_EvidenceCRT",
+          "materials": [
+            "MAT_Terminal_CrtGlass"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "SM_Notice_Evidence0",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Midnight"
+          ],
+          "source_triangles": 36,
+          "export_triangles": 36
+        },
+        {
+          "object": "SIGN_Evidence0",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 495,
+          "export_triangles": 2052
+        },
+        {
+          "object": "SM_Notice_Evidence1",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Midnight"
+          ],
+          "source_triangles": 36,
+          "export_triangles": 36
+        },
+        {
+          "object": "SIGN_Evidence1",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 466,
+          "export_triangles": 1940
+        },
+        {
+          "object": "SM_Notice_Evidence2",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Midnight"
+          ],
+          "source_triangles": 36,
+          "export_triangles": 36
+        },
+        {
+          "object": "SIGN_Evidence2",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 405,
+          "export_triangles": 1688
+        }
+      ],
+      "bytes": 255884,
+      "status": "exported"
+    },
+    {
+      "name": "10_CONTROL_ROOM",
+      "file": "blender/lobby/exports/10_CONTROL_ROOM.fbx",
+      "source": "10_CONTROL_ROOM",
+      "units": "meters",
+      "placement_origin_m": [
+        0,
+        0,
+        0
+      ],
+      "dimensions_m": [
+        16.18,
+        3.861,
+        4.51
+      ],
+      "triangles": 8796,
+      "parts": [
+        {
+          "object": "SM_Dispatch_MonitoringStations",
+          "materials": [
+            "MAT_Terminal_Wood",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_Canvas",
+            "MAT_Terminal_MutedCyan",
+            "MAT_Terminal_Amber"
+          ],
+          "source_triangles": 1704,
+          "export_triangles": 1704
+        },
+        {
+          "object": "SM_CRT_Monitor01",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_TransitWhite"
+          ],
+          "source_triangles": 756,
+          "export_triangles": 756
+        },
+        {
+          "object": "SCREEN_Monitor01",
+          "materials": [
+            "MAT_Terminal_CrtGlass"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "SM_CRT_Monitor02",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_TransitWhite"
+          ],
+          "source_triangles": 756,
+          "export_triangles": 756
+        },
+        {
+          "object": "SCREEN_Monitor02",
+          "materials": [
+            "MAT_Terminal_CrtGlass"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "SM_CRT_Monitor03",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_TransitWhite"
+          ],
+          "source_triangles": 756,
+          "export_triangles": 756
+        },
+        {
+          "object": "SCREEN_Monitor03",
+          "materials": [
+            "MAT_Terminal_CrtGlass"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "SM_CRT_Monitor04",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_TransitWhite"
+          ],
+          "source_triangles": 756,
+          "export_triangles": 756
+        },
+        {
+          "object": "SCREEN_Monitor04",
+          "materials": [
+            "MAT_Terminal_CrtGlass"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "SM_CRT_Monitor05",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_TransitWhite"
+          ],
+          "source_triangles": 756,
+          "export_triangles": 756
+        },
+        {
+          "object": "SCREEN_Monitor05",
+          "materials": [
+            "MAT_Terminal_CrtGlass"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "SM_CRT_Monitor06",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_TransitWhite"
+          ],
+          "source_triangles": 756,
+          "export_triangles": 756
+        },
+        {
+          "object": "SCREEN_Monitor06",
+          "materials": [
+            "MAT_Terminal_CrtGlass"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "SIGN_ControlDistrictStatus",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 227,
+          "export_triangles": 956
+        },
+        {
+          "object": "SM_Control_ChapterMap",
+          "materials": [
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "SM_Chapter01_OfficialMap",
+          "materials": [
+            "MAT_District00_OfficialMap"
+          ],
+          "source_triangles": 2,
+          "export_triangles": 12
+        },
+        {
+          "object": "SIGN_DistrictMapLabel",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 360,
+          "export_triangles": 1504
+        }
+      ],
+      "bytes": 237948,
+      "status": "exported"
+    },
+    {
+      "name": "11_TRAINING_BOOTH",
+      "file": "blender/lobby/exports/11_TRAINING_BOOTH.fbx",
+      "source": "11_TRAINING_BOOTH",
+      "units": "meters",
+      "placement_origin_m": [
+        0,
+        0,
+        0
+      ],
+      "dimensions_m": [
+        6.435,
+        12.229,
+        2.975
+      ],
+      "triangles": 4836,
+      "parts": [
+        {
+          "object": "SM_Training_PracticeDoorAndDesk",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Wood",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Olive",
+            "MAT_Terminal_Box",
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 192,
+          "export_triangles": 192
+        },
+        {
+          "object": "SIGN_Training12",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 154,
+          "export_triangles": 644
+        },
+        {
+          "object": "SM_Notice_TrainingProtocol",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Midnight"
+          ],
+          "source_triangles": 36,
+          "export_triangles": 36
+        },
+        {
+          "object": "SIGN_TrainingProtocol",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 748,
+          "export_triangles": 3124
+        },
+        {
+          "object": "SM_CRT_TrainingCRT",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_TransitWhite"
+          ],
+          "source_triangles": 756,
+          "export_triangles": 756
+        },
+        {
+          "object": "SCREEN_TrainingCRT",
+          "materials": [
+            "MAT_Terminal_CrtGlass"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "SM_Training_Scanner",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_CrtGlass",
+            "MAT_Terminal_Amber"
+          ],
+          "source_triangles": 72,
+          "export_triangles": 72
+        }
+      ],
+      "bytes": 131068,
+      "status": "exported"
+    },
+    {
+      "name": "13_PROPS",
+      "file": "blender/lobby/exports/13_PROPS.fbx",
+      "source": "13_PROPS",
+      "units": "meters",
+      "placement_origin_m": [
+        0,
+        0,
+        0
+      ],
+      "dimensions_m": [
+        60.99,
+        44.945,
+        1.55
+      ],
+      "triangles": 1560,
+      "parts": [
+        {
+          "object": "SM_Ceiling_PracticalFixtures",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Cream",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 1560,
+          "export_triangles": 1560
+        }
+      ],
+      "bytes": 46812,
+      "status": "exported"
+    },
+    {
+      "name": "16_COLLISION",
+      "file": "blender/lobby/exports/16_COLLISION.fbx",
+      "source": "16_COLLISION",
+      "units": "meters",
+      "placement_origin_m": [
+        0,
+        0,
+        0
+      ],
+      "dimensions_m": [
+        67.2,
+        50.73,
+        9.005
+      ],
+      "triangles": 684,
+      "parts": [
+        {
+          "object": "COL_Concourse_Foundation",
+          "materials": [
+            "MAT_Terminal_Deck",
+            "MAT_Terminal_Terrazzo",
+            "MAT_Terminal_BlackTile"
+          ],
+          "source_triangles": 96,
+          "export_triangles": 96
+        },
+        {
+          "object": "COL_BayAccessGates_Structure",
+          "materials": [
+            "MAT_Terminal_Concrete"
+          ],
+          "source_triangles": 108,
+          "export_triangles": 108
+        },
+        {
+          "object": "COL_WestCorridorDoors_Structure",
+          "materials": [
+            "MAT_Terminal_Concrete"
+          ],
+          "source_triangles": 60,
+          "export_triangles": 60
+        },
+        {
+          "object": "COL_EastCorridorDoors_Structure",
+          "materials": [
+            "MAT_Terminal_Concrete"
+          ],
+          "source_triangles": 60,
+          "export_triangles": 60
+        },
+        {
+          "object": "COL_SouthFacade_Structure",
+          "materials": [
+            "MAT_Terminal_Concrete"
+          ],
+          "source_triangles": 180,
+          "export_triangles": 180
+        },
+        {
+          "object": "COL_NorthTruckFacade_Structure",
+          "materials": [
+            "MAT_Terminal_Concrete"
+          ],
+          "source_triangles": 108,
+          "export_triangles": 108
+        },
+        {
+          "object": "COL_Training_Entry_Structure",
+          "materials": [
+            "MAT_Terminal_Concrete"
+          ],
+          "source_triangles": 36,
+          "export_triangles": 36
+        },
+        {
+          "object": "COL_GarageDivider_1_Structure",
+          "materials": [
+            "MAT_Terminal_Concrete"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "COL_GarageDivider_2_Structure",
+          "materials": [
+            "MAT_Terminal_Concrete"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "COL_GarageDivider_3_Structure",
+          "materials": [
+            "MAT_Terminal_Concrete"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        }
+      ],
+      "bytes": 52204,
+      "status": "exported"
+    },
+    {
+      "name": "19_EXPORT",
+      "file": "blender/lobby/exports/19_EXPORT.fbx",
+      "source": "19_EXPORT",
+      "units": "meters",
+      "placement_origin_m": [
+        0,
+        0,
+        0
+      ],
+      "dimensions_m": [
+        2.8,
+        2.8,
+        2.8
+      ],
+      "triangles": 12,
+      "parts": [
+        {
+          "object": "SM_Lobby_Calibration_10_Studs",
+          "materials": [
+            "MAT_Terminal_SafetyYellow"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        }
+      ],
+      "bytes": 15324,
+      "status": "exported"
+    },
+    {
+      "name": "SM_Kit_CRT",
+      "file": "blender/lobby/exports/SM_Kit_CRT.fbx",
+      "source": "Reusable Props",
+      "units": "meters",
+      "placement_origin_m": [
+        3.9000000953674316,
+        -2.0999999046325684,
+        0.0
+      ],
+      "dimensions_m": [
+        0.703,
+        0.8,
+        0.536
+      ],
+      "triangles": 756,
+      "parts": [
+        {
+          "object": "SM_Kit_CRT",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_TransitWhite"
+          ],
+          "source_triangles": 756,
+          "export_triangles": 756
+        }
+      ],
+      "bytes": 32236,
+      "status": "exported"
+    },
+    {
+      "name": "SM_Kit_Camera",
+      "file": "blender/lobby/exports/SM_Kit_Camera.fbx",
+      "source": "Reusable Props",
+      "units": "meters",
+      "placement_origin_m": [
+        11.699999809265137,
+        -2.0999999046325684,
+        0.0
+      ],
+      "dimensions_m": [
+        0.24,
+        0.701,
+        0.41
+      ],
+      "triangles": 96,
+      "parts": [
+        {
+          "object": "SM_Kit_Camera",
+          "materials": [
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Cream",
+            "MAT_Terminal_CrtGlass"
+          ],
+          "source_triangles": 96,
+          "export_triangles": 96
+        }
+      ],
+      "bytes": 20876,
+      "status": "exported"
+    },
+    {
+      "name": "SM_Kit_FilingCabinet",
+      "file": "blender/lobby/exports/SM_Kit_FilingCabinet.fbx",
+      "source": "Reusable Props",
+      "units": "meters",
+      "placement_origin_m": [
+        0.0,
+        -2.0999999046325684,
+        0.0
+      ],
+      "dimensions_m": [
+        0.91,
+        0.636,
+        1.6
+      ],
+      "triangles": 156,
+      "parts": [
+        {
+          "object": "SM_Kit_FilingCabinet",
+          "materials": [
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 156,
+          "export_triangles": 156
+        }
+      ],
+      "bytes": 21580,
+      "status": "exported"
+    },
+    {
+      "name": "SM_Kit_Flashlight",
+      "file": "blender/lobby/exports/SM_Kit_Flashlight.fbx",
+      "source": "Reusable Props",
+      "units": "meters",
+      "placement_origin_m": [
+        3.9000000953674316,
+        2.0999999046325684,
+        0.0
+      ],
+      "dimensions_m": [
+        0.148,
+        0.396,
+        0.148
+      ],
+      "triangles": 288,
+      "parts": [
+        {
+          "object": "SM_Kit_Flashlight",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_DarkGlass",
+            "MAT_Terminal_Amber"
+          ],
+          "source_triangles": 288,
+          "export_triangles": 288
+        }
+      ],
+      "bytes": 26956,
+      "status": "exported"
+    },
+    {
+      "name": "SM_Kit_Locker",
+      "file": "blender/lobby/exports/SM_Kit_Locker.fbx",
+      "source": "Reusable Props",
+      "units": "meters",
+      "placement_origin_m": [
+        7.800000190734863,
+        -2.0999999046325684,
+        0.0
+      ],
+      "dimensions_m": [
+        0.56,
+        0.553,
+        2.18
+      ],
+      "triangles": 132,
+      "parts": [
+        {
+          "object": "SM_Kit_Locker",
+          "materials": [
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Olive"
+          ],
+          "source_triangles": 132,
+          "export_triangles": 132
+        }
+      ],
+      "bytes": 20044,
+      "status": "exported"
+    },
+    {
+      "name": "SM_Kit_OfficeChair",
+      "file": "blender/lobby/exports/SM_Kit_OfficeChair.fbx",
+      "source": "Reusable Props",
+      "units": "meters",
+      "placement_origin_m": [
+        -11.699999809265137,
+        -2.0999999046325684,
+        0.0
+      ],
+      "dimensions_m": [
+        0.585,
+        0.662,
+        1.03
+      ],
+      "triangles": 280,
+      "parts": [
+        {
+          "object": "SM_Kit_OfficeChair",
+          "materials": [
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_Canvas"
+          ],
+          "source_triangles": 280,
+          "export_triangles": 280
+        }
+      ],
+      "bytes": 27228,
+      "status": "exported"
+    },
+    {
+      "name": "SM_Kit_Parcel",
+      "file": "blender/lobby/exports/SM_Kit_Parcel.fbx",
+      "source": "Reusable Props",
+      "units": "meters",
+      "placement_origin_m": [
+        -7.800000190734863,
+        2.0999999046325684,
+        0.0
+      ],
+      "dimensions_m": [
+        0.55,
+        0.442,
+        0.431
+      ],
+      "triangles": 36,
+      "parts": [
+        {
+          "object": "SM_Kit_Parcel",
+          "materials": [
+            "MAT_Terminal_Box",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 36,
+          "export_triangles": 36
+        }
+      ],
+      "bytes": 18012,
+      "status": "exported"
+    },
+    {
+      "name": "SM_Kit_Rack",
+      "file": "blender/lobby/exports/SM_Kit_Rack.fbx",
+      "source": "Reusable Props",
+      "units": "meters",
+      "placement_origin_m": [
+        -3.9000000953674316,
+        -2.0999999046325684,
+        0.0
+      ],
+      "dimensions_m": [
+        2.69,
+        0.72,
+        1.83
+      ],
+      "triangles": 420,
+      "parts": [
+        {
+          "object": "SM_Kit_Rack",
+          "materials": [
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Box",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 420,
+          "export_triangles": 420
+        }
+      ],
+      "bytes": 28156,
+      "status": "exported"
+    },
+    {
+      "name": "SM_Kit_Radio",
+      "file": "blender/lobby/exports/SM_Kit_Radio.fbx",
+      "source": "Reusable Props",
+      "units": "meters",
+      "placement_origin_m": [
+        0.0,
+        2.0999999046325684,
+        0.0
+      ],
+      "dimensions_m": [
+        0.17,
+        0.103,
+        0.469
+      ],
+      "triangles": 72,
+      "parts": [
+        {
+          "object": "SM_Kit_Radio",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_CrtGlass"
+          ],
+          "source_triangles": 72,
+          "export_triangles": 72
+        }
+      ],
+      "bytes": 19116,
+      "status": "exported"
+    },
+    {
+      "name": "SM_Kit_Scanner",
+      "file": "blender/lobby/exports/SM_Kit_Scanner.fbx",
+      "source": "Reusable Props",
+      "units": "meters",
+      "placement_origin_m": [
+        7.800000190734863,
+        2.0999999046325684,
+        0.0
+      ],
+      "dimensions_m": [
+        0.205,
+        0.289,
+        0.162
+      ],
+      "triangles": 72,
+      "parts": [
+        {
+          "object": "SM_Kit_Scanner",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_CrtGlass",
+            "MAT_Terminal_Amber"
+          ],
+          "source_triangles": 72,
+          "export_triangles": 72
+        }
+      ],
+      "bytes": 19868,
+      "status": "exported"
+    },
+    {
+      "name": "SM_Kit_Vent",
+      "file": "blender/lobby/exports/SM_Kit_Vent.fbx",
+      "source": "Reusable Props",
+      "units": "meters",
+      "placement_origin_m": [
+        -11.699999809265137,
+        2.0999999046325684,
+        0.0
+      ],
+      "dimensions_m": [
+        1.45,
+        0.164,
+        0.58
+      ],
+      "triangles": 84,
+      "parts": [
+        {
+          "object": "SM_Kit_Vent",
+          "materials": [
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 84,
+          "export_triangles": 84
+        }
+      ],
+      "bytes": 17724,
+      "status": "exported"
+    },
+    {
+      "name": "SM_Kit_WindowModule",
+      "file": "blender/lobby/exports/SM_Kit_WindowModule.fbx",
+      "source": "Reusable Props",
+      "units": "meters",
+      "placement_origin_m": [
+        -7.800000190734863,
+        -2.0999999046325684,
+        0.0
+      ],
+      "dimensions_m": [
+        2.4,
+        0.253,
+        2.34
+      ],
+      "triangles": 24,
+      "parts": [
+        {
+          "object": "SM_Kit_WindowModule",
+          "materials": [
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_DarkGlass"
+          ],
+          "source_triangles": 24,
+          "export_triangles": 24
+        }
+      ],
+      "bytes": 16700,
+      "status": "exported"
+    },
+    {
+      "name": "SM_Kit_WorkDesk",
+      "file": "blender/lobby/exports/SM_Kit_WorkDesk.fbx",
+      "source": "Reusable Props",
+      "units": "meters",
+      "placement_origin_m": [
+        -3.9000000953674316,
+        2.0999999046325684,
+        0.0
+      ],
+      "dimensions_m": [
+        2.88,
+        1.059,
+        0.95
+      ],
+      "triangles": 84,
+      "parts": [
+        {
+          "object": "SM_Kit_WorkDesk",
+          "materials": [
+            "MAT_Terminal_Wood",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 84,
+          "export_triangles": 84
+        }
+      ],
+      "bytes": 20108,
+      "status": "exported"
+    },
+    {
+      "name": "NOX_EXPRESS_MODULAR_VAN",
+      "file": "blender/lobby/exports/NOX_EXPRESS_MODULAR_VAN.fbx",
+      "source": "Modular Van",
+      "units": "meters",
+      "placement_origin_m": [
+        0.0,
+        6.650000095367432,
+        0.0
+      ],
+      "dimensions_m": [
+        2.452,
+        4.64,
+        2.136
+      ],
+      "triangles": 2768,
+      "parts": [
+        {
+          "object": "SM_Van_Chassis",
+          "materials": [
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_DarkGlass",
+            "MAT_Terminal_CrtGlass",
+            "MAT_Terminal_Cream",
+            "MAT_Terminal_Amber"
+          ],
+          "source_triangles": 204,
+          "export_triangles": 204
+        },
+        {
+          "object": "SM_Van_CreamEnvelope",
+          "materials": [
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_DarkGlass"
+          ],
+          "source_triangles": 156,
+          "export_triangles": 156
+        },
+        {
+          "object": "SM_Van_Cabin",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_Canvas",
+            "MAT_Terminal_Box",
+            "MAT_Terminal_Brass",
+            "MAT_Terminal_Cream",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 300,
+          "export_triangles": 300
+        },
+        {
+          "object": "MOV_Van_FrontDoor_-1",
+          "materials": [
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_DarkGlass",
+            "MAT_Terminal_Amber",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 48,
+          "export_triangles": 48
+        },
+        {
+          "object": "MOV_Van_RearDoor_-1",
+          "materials": [
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 24,
+          "export_triangles": 24
+        },
+        {
+          "object": "MOV_Van_WheelFront_-1",
+          "materials": [
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 404,
+          "export_triangles": 404
+        },
+        {
+          "object": "MOV_Van_WheelRear_-1",
+          "materials": [
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 404,
+          "export_triangles": 404
+        },
+        {
+          "object": "MOV_Van_FrontDoor_+1",
+          "materials": [
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_DarkGlass",
+            "MAT_Terminal_Amber",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 48,
+          "export_triangles": 48
+        },
+        {
+          "object": "MOV_Van_RearDoor_+1",
+          "materials": [
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 24,
+          "export_triangles": 24
+        },
+        {
+          "object": "MOV_Van_WheelFront_+1",
+          "materials": [
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 404,
+          "export_triangles": 404
+        },
+        {
+          "object": "MOV_Van_WheelRear_+1",
+          "materials": [
+            "MAT_Terminal_Midnight",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Navy"
+          ],
+          "source_triangles": 404,
+          "export_triangles": 404
+        },
+        {
+          "object": "MOV_Van_SlidingDoor",
+          "materials": [
+            "MAT_Terminal_TransitWhite",
+            "MAT_Terminal_DarkGlass",
+            "MAT_Terminal_WeatheredSteel",
+            "MAT_Terminal_Amber"
+          ],
+          "source_triangles": 48,
+          "export_triangles": 48
+        },
+        {
+          "object": "MOV_Van_SteeringWheel",
+          "materials": [
+            "MAT_Terminal_Navy",
+            "MAT_Terminal_WeatheredSteel"
+          ],
+          "source_triangles": 252,
+          "export_triangles": 252
+        },
+        {
+          "object": "MOV_Van_Headlight_-1",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "MOV_Van_BrakeLight_-1",
+          "materials": [
+            "MAT_Terminal_EmergencyRed"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "MOV_Van_Headlight_+1",
+          "materials": [
+            "MAT_Terminal_Cream"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        },
+        {
+          "object": "MOV_Van_BrakeLight_+1",
+          "materials": [
+            "MAT_Terminal_EmergencyRed"
+          ],
+          "source_triangles": 12,
+          "export_triangles": 12
+        }
+      ],
+      "bytes": 137884,
+      "status": "exported"
+    }
+  ],
+  "textures": [
+    "blender/lobby/textures/TEX_Lobby_Box_BaseColor.png",
+    "blender/lobby/textures/TEX_Lobby_Box_Normal.png",
+    "blender/lobby/textures/TEX_Lobby_Box_Roughness.png",
+    "blender/lobby/textures/TEX_Lobby_Canvas_BaseColor.png",
+    "blender/lobby/textures/TEX_Lobby_Canvas_Normal.png",
+    "blender/lobby/textures/TEX_Lobby_Canvas_Roughness.png",
+    "blender/lobby/textures/TEX_Lobby_Concrete_BaseColor.png",
+    "blender/lobby/textures/TEX_Lobby_Concrete_Normal.png",
+    "blender/lobby/textures/TEX_Lobby_Concrete_Roughness.png",
+    "blender/lobby/textures/TEX_Lobby_Navy_BaseColor.png",
+    "blender/lobby/textures/TEX_Lobby_Navy_Normal.png",
+    "blender/lobby/textures/TEX_Lobby_Navy_Roughness.png",
+    "blender/lobby/textures/TEX_Lobby_Terrazzo_BaseColor.png",
+    "blender/lobby/textures/TEX_Lobby_Terrazzo_Normal.png",
+    "blender/lobby/textures/TEX_Lobby_Terrazzo_Roughness.png",
+    "blender/lobby/textures/TEX_Lobby_WeatheredSteel_BaseColor.png",
+    "blender/lobby/textures/TEX_Lobby_WeatheredSteel_Normal.png",
+    "blender/lobby/textures/TEX_Lobby_WeatheredSteel_Roughness.png",
+    "blender/lobby/textures/TEX_Lobby_WetRoad_BaseColor.png",
+    "blender/lobby/textures/TEX_Lobby_WetRoad_Normal.png",
+    "blender/lobby/textures/TEX_Lobby_WetRoad_Roughness.png",
+    "blender/lobby/textures/TEX_Lobby_Wood_BaseColor.png",
+    "blender/lobby/textures/TEX_Lobby_Wood_Normal.png",
+    "blender/lobby/textures/TEX_Lobby_Wood_Roughness.png"
+  ]
+}

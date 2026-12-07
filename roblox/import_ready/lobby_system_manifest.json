@@ -1,0 +1,22 @@
+{
+  "lobby": "NØX EXPRESS — Night Shift Terminal",
+  "phase": "Complete lobby system",
+  "placeId": 99651524946277,
+  "chapter01PlaceId": 73075545151364,
+  "environment": {
+    "blender": "blender/lobby/scenes/NOX_EXPRESS_LOBBY_MASTER.blend",
+    "runtimeModel": "roblox/import_ready/NOX_EXPRESS_NIGHT_SHIFT_TERMINAL.rbxm",
+    "localPlaytest": "roblox/import_ready/NOX_EXPRESS_NIGHT_SHIFT_PLAYTEST.rbxl",
+    "van": "Existing lobby project model"
+  },
+  "additions": {
+    "runtimeObjects": ["CourierHall", "ScreenDeliveries", "ScreenCompletedShifts", "ScreenPerfectShifts", "PodiumRank01", "PodiumRank02", "PodiumRank03", "DetailTerminal", "CapacityScreen"],
+    "icons": "art/lobby/icons/*.png",
+    "audio": "art/lobby/audio/*.wav",
+    "avatarDisplay": "Roblox user thumbnails and avatar models",
+    "chapterCover": "Original Roblox ViewportFrame scene"
+  },
+  "uploads": [],
+  "audioAssetRegistration": "pending approval",
+  "documents": ["docs/LOBBY_SYSTEM_DOCUMENTATION.md", "docs/TELEPORT_SETUP.md", "docs/LEADERBOARD_SYSTEM.md", "docs/UI_DESIGN_SYSTEM.md", "docs/LOBBY_QA_REPORT.md"]
+}

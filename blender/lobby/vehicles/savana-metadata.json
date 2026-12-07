@@ -1,0 +1,275 @@
+{
+  "source": "https://sketchfab.com/3d-models/gmc-savana-2003-4edcc45eed78406b8cbc1bc734f68cdc",
+  "author": "geyges",
+  "license": "Sketchfab Standard",
+  "mPerStud": 0.28,
+  "sourceTriangles": 186631,
+  "materials": {
+    "Body_Black_Matte": {
+      "rgb": [
+        28,
+        28,
+        28
+      ],
+      "alpha": 1.0,
+      "metallic": 0.0,
+      "triangles": 16911
+    },
+    "Body_Mirror": {
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "alpha": 1.0,
+      "metallic": 1.0,
+      "triangles": 4958
+    },
+    "Body_Dark_Black_Matte": {
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "alpha": 1.0,
+      "metallic": 0.0,
+      "triangles": 856
+    },
+    "Body_Car_Paint": {
+      "rgb": [
+        169,
+        169,
+        169
+      ],
+      "alpha": 1.0,
+      "metallic": 0.0,
+      "triangles": 19612
+    },
+    "Body_Plastic_Grey_R0_6": {
+      "rgb": [
+        70,
+        65,
+        61
+      ],
+      "alpha": 1.0,
+      "metallic": 0.0,
+      "triangles": 12482
+    },
+    "Body_Plastic_Black_R0_6": {
+      "rgb": [
+        24,
+        23,
+        24
+      ],
+      "alpha": 1.0,
+      "metallic": 0.0,
+      "triangles": 12912
+    },
+    "Body_MetalPainted_Black_R0_1": {
+      "rgb": [
+        33,
+        33,
+        33
+      ],
+      "alpha": 1.0,
+      "metallic": 0.0,
+      "triangles": 187
+    },
+    "Body_Light_Glass": {
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "alpha": 0.5,
+      "metallic": 0.0,
+      "triangles": 768
+    },
+    "Body_Orange_Lens": {
+      "rgb": [
+        223,
+        148,
+        0
+      ],
+      "alpha": 0.5,
+      "metallic": 1.0,
+      "triangles": 472
+    },
+    "RearRight_Car_Paint": {
+      "rgb": [
+        169,
+        169,
+        169
+      ],
+      "alpha": 1.0,
+      "metallic": 0.0,
+      "triangles": 1736
+    },
+    "RearRight_Plastic_Black_R0_6": {
+      "rgb": [
+        24,
+        23,
+        24
+      ],
+      "alpha": 1.0,
+      "metallic": 0.0,
+      "triangles": 252
+    },
+    "RearRight_Mirror": {
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "alpha": 1.0,
+      "metallic": 1.0,
+      "triangles": 654
+    },
+    "RearLeft_Car_Paint": {
+      "rgb": [
+        169,
+        169,
+        169
+      ],
+      "alpha": 1.0,
+      "metallic": 0.0,
+      "triangles": 2016
+    },
+    "RearLeft_Black_Matte": {
+      "rgb": [
+        28,
+        28,
+        28
+      ],
+      "alpha": 1.0,
+      "metallic": 0.0,
+      "triangles": 514
+    },
+    "RearLeft_Plastic_Black_R0_6": {
+      "rgb": [
+        24,
+        23,
+        24
+      ],
+      "alpha": 1.0,
+      "metallic": 0.0,
+      "triangles": 520
+    },
+    "Body_Window": {
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "alpha": 0.5,
+      "metallic": 0.0,
+      "triangles": 580
+    },
+    "Body_Plastic_Red_R0_6": {
+      "rgb": [
+        169,
+        21,
+        0
+      ],
+      "alpha": 1.0,
+      "metallic": 0.0,
+      "triangles": 4
+    },
+    "Body_LightBulb_White_E100_0": {
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "alpha": 0.5,
+      "metallic": 0.0,
+      "triangles": 1344
+    },
+    "Body_LightBulb_White_E010_0": {
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "alpha": 0.5,
+      "metallic": 0.0,
+      "triangles": 3136
+    },
+    "Body_Red_Lens": {
+      "rgb": [
+        138,
+        4,
+        0
+      ],
+      "alpha": 0.5,
+      "metallic": 1.0,
+      "triangles": 1460
+    },
+    "Body_Tire": {
+      "rgb": [
+        77,
+        77,
+        77
+      ],
+      "alpha": 1.0,
+      "metallic": 1.0,
+      "triangles": 6798
+    },
+    "Body_Aluminum": {
+      "rgb": [
+        201,
+        201,
+        201
+      ],
+      "alpha": 1.0,
+      "metallic": 1.0,
+      "triangles": 19419
+    },
+    "Body_NOX_cargo_seat_canvas": {
+      "rgb": [
+        86,
+        94,
+        92
+      ],
+      "alpha": 1.0,
+      "metallic": 0.0,
+      "triangles": 392
+    },
+    "Body_NOX_cargo_seat_frame": {
+      "rgb": [
+        53,
+        56,
+        55
+      ],
+      "alpha": 1.0,
+      "metallic": 0.3199999928474426,
+      "triangles": 196
+    }
+  },
+  "seats": [
+    [
+      -1.6964285714285712,
+      3.321428571428571,
+      -3.571428571428571
+    ],
+    [
+      1.6964285714285712,
+      3.321428571428571,
+      -3.571428571428571
+    ],
+    [
+      -1.714285714285714,
+      3.25,
+      2.9999999999999996
+    ],
+    [
+      1.714285714285714,
+      3.25,
+      2.9999999999999996
+    ]
+  ],
+  "doors": {
+    "RearRight": -104.0,
+    "RearLeft": 104.0
+  }
+}

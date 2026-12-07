@@ -1,0 +1,45 @@
+{
+  "name": "NOX Night Shift Terminal",
+  "tree": {
+    "$className": "DataModel",
+    "Workspace": {
+      "$className": "Workspace",
+      "$properties": { "StreamingEnabled": true },
+      "NOXLobby": { "$path": "import_ready/NOX_EXPRESS_NIGHT_SHIFT_TERMINAL.rbxm" }
+    },
+    "MaterialService": {
+      "NOXMaterialVariants": { "$path": "graphics/NOXMaterialVariants.rbxmx" }
+    },
+    "Lighting": {
+      "$className": "Lighting",
+      "$properties": {
+        "ClockTime": 0,
+        "Brightness": 2,
+        "LightingStyle": "Realistic",
+        "PrioritizeLightingQuality": true,
+        "GlobalShadows": true,
+        "ShadowSoftness": 0.30,
+        "ExposureCompensation": -0.08,
+        "Ambient": [0.30588235, 0.30196078, 0.28627451],
+        "OutdoorAmbient": [0.34509804, 0.36078431, 0.38431373],
+        "EnvironmentDiffuseScale": 0.47,
+        "EnvironmentSpecularScale": 0.72
+      }
+    },
+    "ReplicatedStorage": {
+      "NOXShared": { "$path": "shared" }
+    },
+    "ServerScriptService": {
+      "NOXLobby": { "$path": "lobby/server" }
+    },
+    "ServerStorage": {
+      "NOXSavana": { "$path": "import_ready/NOX_SAVANA_TEMPLATE.rbxmx" },
+      "UnitTest": { "$path": "tests" }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "NOXLobby": { "$path": "lobby/client" }
+      }
+    }
+  }
+}

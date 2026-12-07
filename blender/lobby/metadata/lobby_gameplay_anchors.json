@@ -1,0 +1,1319 @@
+{
+  "meters_per_stud": 0.28,
+  "items": [
+    {
+      "id": "PlayerSpawn_01",
+      "object": "ANCHOR_PlayerSpawn_01",
+      "category": "spawn",
+      "room": "Reception",
+      "bay": null,
+      "position_m": [
+        -3.1,
+        -22.12,
+        0.07
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "PlayerSpawn_02",
+      "object": "ANCHOR_PlayerSpawn_02",
+      "category": "spawn",
+      "room": "Reception",
+      "bay": null,
+      "position_m": [
+        -1.05,
+        -22.12,
+        0.07
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "PlayerSpawn_03",
+      "object": "ANCHOR_PlayerSpawn_03",
+      "category": "spawn",
+      "room": "Reception",
+      "bay": null,
+      "position_m": [
+        1.05,
+        -22.12,
+        0.07
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "PlayerSpawn_04",
+      "object": "ANCHOR_PlayerSpawn_04",
+      "category": "spawn",
+      "room": "Reception",
+      "bay": null,
+      "position_m": [
+        3.1,
+        -22.12,
+        0.07
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "ReceptionNPC",
+      "object": "ANCHOR_ReceptionNPC",
+      "category": "npc",
+      "room": "Reception",
+      "bay": null,
+      "position_m": [
+        8.44,
+        -15.13,
+        0.01
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        0
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "ReceptionTerminal",
+      "object": "ANCHOR_ReceptionTerminal",
+      "category": "interaction",
+      "room": "Reception",
+      "bay": null,
+      "position_m": [
+        7.05,
+        -17.35,
+        0.04
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        0
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "ReturnFromChapter",
+      "object": "ANCHOR_ReturnFromChapter",
+      "category": "return",
+      "room": "Reception",
+      "bay": null,
+      "position_m": [
+        0.0,
+        -21.07,
+        0.07
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        0
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay01_JoinZone",
+      "object": "ANCHOR_Bay01_JoinZone",
+      "category": "gather",
+      "room": "Bay01",
+      "bay": 1,
+      "position_m": [
+        -25.2,
+        12.28,
+        0.04
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay01_Terminal",
+      "object": "ANCHOR_Bay01_Terminal",
+      "category": "interaction",
+      "room": "Bay01",
+      "bay": 1,
+      "position_m": [
+        -30.25,
+        11.88,
+        0.04
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay01_VanSpawn",
+      "object": "ANCHOR_Bay01_VanSpawn",
+      "category": "vehicle",
+      "room": "Bay01",
+      "bay": 1,
+      "position_m": [
+        -25.17,
+        18.23,
+        0.02
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay01_DepartureCamera",
+      "object": "ANCHOR_Bay01_DepartureCamera",
+      "category": "camera",
+      "room": "Bay01",
+      "bay": 1,
+      "position_m": [
+        -30.92,
+        14.35,
+        1.76
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay01_DepartureExit",
+      "object": "ANCHOR_Bay01_DepartureExit",
+      "category": "drive",
+      "room": "Bay01",
+      "bay": 1,
+      "position_m": [
+        -25.2,
+        28.09,
+        0.03
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay01_DoorClosed",
+      "object": "ANCHOR_Bay01_DoorClosed",
+      "category": "pose",
+      "room": "Bay01",
+      "bay": 1,
+      "position_m": [
+        -25.2,
+        25.06,
+        0.02
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay01_DoorOpen",
+      "object": "ANCHOR_Bay01_DoorOpen",
+      "category": "pose",
+      "room": "Bay01",
+      "bay": 1,
+      "position_m": [
+        -25.2,
+        25.06,
+        3.49
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay01_DoorIndicator",
+      "object": "ANCHOR_Bay01_DoorIndicator",
+      "category": "indicator",
+      "room": "Bay01",
+      "bay": 1,
+      "position_m": [
+        -29.3,
+        24.5,
+        1.43
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay01_UIScreen",
+      "object": "ANCHOR_Bay01_UIScreen",
+      "category": "surface",
+      "room": "Bay01",
+      "bay": 1,
+      "position_m": [
+        -30.25,
+        12.518,
+        1.25
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay01_BoardingCamera",
+      "object": "ANCHOR_Bay01_BoardingCamera",
+      "category": "camera",
+      "room": "Bay01",
+      "bay": 1,
+      "position_m": [
+        -27.87,
+        17.07,
+        2.76
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay01_DriverSeat",
+      "object": "ANCHOR_Bay01_DriverSeat",
+      "category": "seat",
+      "room": "Bay01",
+      "bay": 1,
+      "position_m": [
+        -24.7,
+        18.92,
+        0.99
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay01_PassengerSeat_01",
+      "object": "ANCHOR_Bay01_PassengerSeat_01",
+      "category": "seat",
+      "room": "Bay01",
+      "bay": 1,
+      "position_m": [
+        -25.64,
+        18.92,
+        0.99
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay01_PassengerSeat_02",
+      "object": "ANCHOR_Bay01_PassengerSeat_02",
+      "category": "seat",
+      "room": "Bay01",
+      "bay": 1,
+      "position_m": [
+        -24.7,
+        17.92,
+        0.99
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay01_PassengerSeat_03",
+      "object": "ANCHOR_Bay01_PassengerSeat_03",
+      "category": "seat",
+      "room": "Bay01",
+      "bay": 1,
+      "position_m": [
+        -25.64,
+        17.92,
+        0.99
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay01_ParcelStorage",
+      "object": "ANCHOR_Bay01_ParcelStorage",
+      "category": "cargo",
+      "room": "Bay01",
+      "bay": 1,
+      "position_m": [
+        -24.71,
+        16.69,
+        0.91
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay02_JoinZone",
+      "object": "ANCHOR_Bay02_JoinZone",
+      "category": "gather",
+      "room": "Bay02",
+      "bay": 2,
+      "position_m": [
+        -8.4,
+        12.28,
+        0.04
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay02_Terminal",
+      "object": "ANCHOR_Bay02_Terminal",
+      "category": "interaction",
+      "room": "Bay02",
+      "bay": 2,
+      "position_m": [
+        -13.45,
+        11.88,
+        0.04
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay02_VanSpawn",
+      "object": "ANCHOR_Bay02_VanSpawn",
+      "category": "vehicle",
+      "room": "Bay02",
+      "bay": 2,
+      "position_m": [
+        -8.37,
+        18.23,
+        0.02
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay02_DepartureCamera",
+      "object": "ANCHOR_Bay02_DepartureCamera",
+      "category": "camera",
+      "room": "Bay02",
+      "bay": 2,
+      "position_m": [
+        -14.12,
+        14.35,
+        1.76
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay02_DepartureExit",
+      "object": "ANCHOR_Bay02_DepartureExit",
+      "category": "drive",
+      "room": "Bay02",
+      "bay": 2,
+      "position_m": [
+        -8.4,
+        28.09,
+        0.03
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay02_DoorClosed",
+      "object": "ANCHOR_Bay02_DoorClosed",
+      "category": "pose",
+      "room": "Bay02",
+      "bay": 2,
+      "position_m": [
+        -8.4,
+        25.06,
+        0.02
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay02_DoorOpen",
+      "object": "ANCHOR_Bay02_DoorOpen",
+      "category": "pose",
+      "room": "Bay02",
+      "bay": 2,
+      "position_m": [
+        -8.4,
+        25.06,
+        3.49
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay02_DoorIndicator",
+      "object": "ANCHOR_Bay02_DoorIndicator",
+      "category": "indicator",
+      "room": "Bay02",
+      "bay": 2,
+      "position_m": [
+        -12.5,
+        24.5,
+        1.43
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay02_UIScreen",
+      "object": "ANCHOR_Bay02_UIScreen",
+      "category": "surface",
+      "room": "Bay02",
+      "bay": 2,
+      "position_m": [
+        -13.45,
+        12.518,
+        1.25
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay02_BoardingCamera",
+      "object": "ANCHOR_Bay02_BoardingCamera",
+      "category": "camera",
+      "room": "Bay02",
+      "bay": 2,
+      "position_m": [
+        -11.07,
+        17.07,
+        2.76
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay02_DriverSeat",
+      "object": "ANCHOR_Bay02_DriverSeat",
+      "category": "seat",
+      "room": "Bay02",
+      "bay": 2,
+      "position_m": [
+        -7.9,
+        18.92,
+        0.99
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay02_PassengerSeat_01",
+      "object": "ANCHOR_Bay02_PassengerSeat_01",
+      "category": "seat",
+      "room": "Bay02",
+      "bay": 2,
+      "position_m": [
+        -8.84,
+        18.92,
+        0.99
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay02_PassengerSeat_02",
+      "object": "ANCHOR_Bay02_PassengerSeat_02",
+      "category": "seat",
+      "room": "Bay02",
+      "bay": 2,
+      "position_m": [
+        -7.9,
+        17.92,
+        0.99
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay02_PassengerSeat_03",
+      "object": "ANCHOR_Bay02_PassengerSeat_03",
+      "category": "seat",
+      "room": "Bay02",
+      "bay": 2,
+      "position_m": [
+        -8.84,
+        17.92,
+        0.99
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay02_ParcelStorage",
+      "object": "ANCHOR_Bay02_ParcelStorage",
+      "category": "cargo",
+      "room": "Bay02",
+      "bay": 2,
+      "position_m": [
+        -7.91,
+        16.69,
+        0.91
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay03_JoinZone",
+      "object": "ANCHOR_Bay03_JoinZone",
+      "category": "gather",
+      "room": "Bay03",
+      "bay": 3,
+      "position_m": [
+        8.4,
+        12.28,
+        0.04
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay03_Terminal",
+      "object": "ANCHOR_Bay03_Terminal",
+      "category": "interaction",
+      "room": "Bay03",
+      "bay": 3,
+      "position_m": [
+        3.35,
+        11.88,
+        0.04
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay03_VanSpawn",
+      "object": "ANCHOR_Bay03_VanSpawn",
+      "category": "vehicle",
+      "room": "Bay03",
+      "bay": 3,
+      "position_m": [
+        8.43,
+        18.23,
+        0.02
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay03_DepartureCamera",
+      "object": "ANCHOR_Bay03_DepartureCamera",
+      "category": "camera",
+      "room": "Bay03",
+      "bay": 3,
+      "position_m": [
+        2.68,
+        14.35,
+        1.76
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay03_DepartureExit",
+      "object": "ANCHOR_Bay03_DepartureExit",
+      "category": "drive",
+      "room": "Bay03",
+      "bay": 3,
+      "position_m": [
+        8.4,
+        28.09,
+        0.03
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay03_DoorClosed",
+      "object": "ANCHOR_Bay03_DoorClosed",
+      "category": "pose",
+      "room": "Bay03",
+      "bay": 3,
+      "position_m": [
+        8.4,
+        25.06,
+        0.02
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay03_DoorOpen",
+      "object": "ANCHOR_Bay03_DoorOpen",
+      "category": "pose",
+      "room": "Bay03",
+      "bay": 3,
+      "position_m": [
+        8.4,
+        25.06,
+        3.49
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay03_DoorIndicator",
+      "object": "ANCHOR_Bay03_DoorIndicator",
+      "category": "indicator",
+      "room": "Bay03",
+      "bay": 3,
+      "position_m": [
+        4.3,
+        24.5,
+        1.43
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay03_UIScreen",
+      "object": "ANCHOR_Bay03_UIScreen",
+      "category": "surface",
+      "room": "Bay03",
+      "bay": 3,
+      "position_m": [
+        3.35,
+        12.518,
+        1.25
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay03_BoardingCamera",
+      "object": "ANCHOR_Bay03_BoardingCamera",
+      "category": "camera",
+      "room": "Bay03",
+      "bay": 3,
+      "position_m": [
+        5.73,
+        17.07,
+        2.76
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay03_DriverSeat",
+      "object": "ANCHOR_Bay03_DriverSeat",
+      "category": "seat",
+      "room": "Bay03",
+      "bay": 3,
+      "position_m": [
+        8.9,
+        18.92,
+        0.99
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay03_PassengerSeat_01",
+      "object": "ANCHOR_Bay03_PassengerSeat_01",
+      "category": "seat",
+      "room": "Bay03",
+      "bay": 3,
+      "position_m": [
+        7.96,
+        18.92,
+        0.99
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay03_PassengerSeat_02",
+      "object": "ANCHOR_Bay03_PassengerSeat_02",
+      "category": "seat",
+      "room": "Bay03",
+      "bay": 3,
+      "position_m": [
+        8.9,
+        17.92,
+        0.99
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay03_PassengerSeat_03",
+      "object": "ANCHOR_Bay03_PassengerSeat_03",
+      "category": "seat",
+      "room": "Bay03",
+      "bay": 3,
+      "position_m": [
+        7.96,
+        17.92,
+        0.99
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay03_ParcelStorage",
+      "object": "ANCHOR_Bay03_ParcelStorage",
+      "category": "cargo",
+      "room": "Bay03",
+      "bay": 3,
+      "position_m": [
+        8.89,
+        16.69,
+        0.91
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay04_JoinZone",
+      "object": "ANCHOR_Bay04_JoinZone",
+      "category": "gather",
+      "room": "Bay04",
+      "bay": 4,
+      "position_m": [
+        25.2,
+        12.28,
+        0.04
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay04_Terminal",
+      "object": "ANCHOR_Bay04_Terminal",
+      "category": "interaction",
+      "room": "Bay04",
+      "bay": 4,
+      "position_m": [
+        20.15,
+        11.88,
+        0.04
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay04_VanSpawn",
+      "object": "ANCHOR_Bay04_VanSpawn",
+      "category": "vehicle",
+      "room": "Bay04",
+      "bay": 4,
+      "position_m": [
+        25.23,
+        18.23,
+        0.02
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay04_DepartureCamera",
+      "object": "ANCHOR_Bay04_DepartureCamera",
+      "category": "camera",
+      "room": "Bay04",
+      "bay": 4,
+      "position_m": [
+        19.48,
+        14.35,
+        1.76
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay04_DepartureExit",
+      "object": "ANCHOR_Bay04_DepartureExit",
+      "category": "drive",
+      "room": "Bay04",
+      "bay": 4,
+      "position_m": [
+        25.2,
+        28.09,
+        0.03
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay04_DoorClosed",
+      "object": "ANCHOR_Bay04_DoorClosed",
+      "category": "pose",
+      "room": "Bay04",
+      "bay": 4,
+      "position_m": [
+        25.2,
+        25.06,
+        0.02
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay04_DoorOpen",
+      "object": "ANCHOR_Bay04_DoorOpen",
+      "category": "pose",
+      "room": "Bay04",
+      "bay": 4,
+      "position_m": [
+        25.2,
+        25.06,
+        3.49
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay04_DoorIndicator",
+      "object": "ANCHOR_Bay04_DoorIndicator",
+      "category": "indicator",
+      "room": "Bay04",
+      "bay": 4,
+      "position_m": [
+        21.1,
+        24.5,
+        1.43
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay04_UIScreen",
+      "object": "ANCHOR_Bay04_UIScreen",
+      "category": "surface",
+      "room": "Bay04",
+      "bay": 4,
+      "position_m": [
+        20.15,
+        12.518,
+        1.25
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay04_BoardingCamera",
+      "object": "ANCHOR_Bay04_BoardingCamera",
+      "category": "camera",
+      "room": "Bay04",
+      "bay": 4,
+      "position_m": [
+        22.53,
+        17.07,
+        2.76
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay04_DriverSeat",
+      "object": "ANCHOR_Bay04_DriverSeat",
+      "category": "seat",
+      "room": "Bay04",
+      "bay": 4,
+      "position_m": [
+        25.7,
+        18.92,
+        0.99
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay04_PassengerSeat_01",
+      "object": "ANCHOR_Bay04_PassengerSeat_01",
+      "category": "seat",
+      "room": "Bay04",
+      "bay": 4,
+      "position_m": [
+        24.76,
+        18.92,
+        0.99
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay04_PassengerSeat_02",
+      "object": "ANCHOR_Bay04_PassengerSeat_02",
+      "category": "seat",
+      "room": "Bay04",
+      "bay": 4,
+      "position_m": [
+        25.7,
+        17.92,
+        0.99
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay04_PassengerSeat_03",
+      "object": "ANCHOR_Bay04_PassengerSeat_03",
+      "category": "seat",
+      "room": "Bay04",
+      "bay": 4,
+      "position_m": [
+        24.76,
+        17.92,
+        0.99
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "Bay04_ParcelStorage",
+      "object": "ANCHOR_Bay04_ParcelStorage",
+      "category": "cargo",
+      "room": "Bay04",
+      "bay": 4,
+      "position_m": [
+        25.69,
+        16.69,
+        0.91
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "ShopInteraction",
+      "object": "ANCHOR_ShopInteraction",
+      "category": "interaction",
+      "room": "Supply",
+      "bay": null,
+      "position_m": [
+        -17.34,
+        -6.2,
+        0.01
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        0
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "LockerInteraction",
+      "object": "ANCHOR_LockerInteraction",
+      "category": "interaction",
+      "room": "Locker",
+      "bay": null,
+      "position_m": [
+        -25.98,
+        4.51,
+        0.0
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        0
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "CharacterPreview",
+      "object": "ANCHOR_CharacterPreview",
+      "category": "preview",
+      "room": "Locker",
+      "bay": null,
+      "position_m": [
+        -15.2,
+        4.75,
+        0.17
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        0
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "EvidenceInteraction",
+      "object": "ANCHOR_EvidenceInteraction",
+      "category": "interaction",
+      "room": "Archive",
+      "bay": null,
+      "position_m": [
+        16.54,
+        -7.24,
+        0.04
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        0
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "ChapterSelection",
+      "object": "ANCHOR_ChapterSelection",
+      "category": "interaction",
+      "room": "Control",
+      "bay": null,
+      "position_m": [
+        22.1,
+        2.06,
+        0.04
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        0
+      ],
+      "meters_per_stud": 0.28
+    },
+    {
+      "id": "TrainingInteraction",
+      "object": "ANCHOR_TrainingInteraction",
+      "category": "interaction",
+      "room": "Training",
+      "bay": null,
+      "position_m": [
+        -28.1,
+        -14.28,
+        0.04
+      ],
+      "rotation_rad": [
+        0,
+        0,
+        0
+      ],
+      "meters_per_stud": 0.28
+    }
+  ]
+}

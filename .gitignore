@@ -1,0 +1,19 @@
+/build/
+/art/previews/
+*.rbxl.lock
+*.rbxlx.lock
+__pycache__/
+*.blend1
+*.log
+optix7cache.db
+.env
+.env.*
+!.env.example
+
+# Redistributable Roblox references remain in roblox/import_ready.
+/blender/lobby/vehicles/NOX_SAVANA_BAY.blend
+/blender/lobby/vehicles/NOX_SAVANA_BAY.glb
+/blender/scenes/MIDNIGHT_DELIVERY_RD00_RELAY_STATION.blend
+/blender/scenes/MIDNIGHT_DELIVERY_RD00_DEEP_FOREST.blend
+/blender/exports/restricted-district/RelayStation00_Visual.glb
+/blender/exports/deep-forest/RelayStation00_Visual.glb

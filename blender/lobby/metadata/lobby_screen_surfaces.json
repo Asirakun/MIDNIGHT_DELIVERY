@@ -1,0 +1,229 @@
+{
+  "items": [
+    {
+      "object": "SCREEN_ReceptionCRT",
+      "room": "Reception",
+      "purpose": "Employee registration",
+      "face": "Front",
+      "position_m": [
+        7.0,
+        -15.958,
+        1.602
+      ],
+      "size_m": [
+        0.53,
+        0.308
+      ]
+    },
+    {
+      "object": "SCREEN_Bay01_CRT",
+      "room": "Bay01",
+      "purpose": "Local party, chapter and ready status",
+      "face": "Front",
+      "position_m": [
+        -30.25,
+        12.518,
+        1.252
+      ],
+      "size_m": [
+        0.53,
+        0.308
+      ]
+    },
+    {
+      "object": "SCREEN_Bay02_CRT",
+      "room": "Bay02",
+      "purpose": "Local party, chapter and ready status",
+      "face": "Front",
+      "position_m": [
+        -13.45,
+        12.518,
+        1.252
+      ],
+      "size_m": [
+        0.53,
+        0.308
+      ]
+    },
+    {
+      "object": "SCREEN_Bay03_CRT",
+      "room": "Bay03",
+      "purpose": "Local party, chapter and ready status",
+      "face": "Front",
+      "position_m": [
+        3.35,
+        12.518,
+        1.252
+      ],
+      "size_m": [
+        0.53,
+        0.308
+      ]
+    },
+    {
+      "object": "SCREEN_Bay04_CRT",
+      "room": "Bay04",
+      "purpose": "Local party, chapter and ready status",
+      "face": "Front",
+      "position_m": [
+        20.15,
+        12.518,
+        1.252
+      ],
+      "size_m": [
+        0.53,
+        0.308
+      ]
+    },
+    {
+      "object": "SCREEN_SupplyCRT",
+      "room": "Supply",
+      "purpose": "Inventory",
+      "face": "Front",
+      "position_m": [
+        -16.95,
+        -5.192,
+        1.272
+      ],
+      "size_m": [
+        0.53,
+        0.308
+      ]
+    },
+    {
+      "object": "SCREEN_IDStation",
+      "room": "Locker",
+      "purpose": "Employee ID",
+      "face": "Front",
+      "position_m": [
+        -17.9,
+        5.128,
+        1.142
+      ],
+      "size_m": [
+        0.53,
+        0.308
+      ]
+    },
+    {
+      "object": "SCREEN_EvidenceCRT",
+      "room": "Archive",
+      "purpose": "Evidence record browser",
+      "face": "Front",
+      "position_m": [
+        16.77,
+        -8.218,
+        1.222
+      ],
+      "size_m": [
+        0.53,
+        0.308
+      ]
+    },
+    {
+      "object": "SCREEN_Monitor01",
+      "room": "Control",
+      "purpose": "CCTV and chapter status",
+      "face": "Front",
+      "position_m": [
+        17.73,
+        3.408,
+        1.232
+      ],
+      "size_m": [
+        0.53,
+        0.308
+      ]
+    },
+    {
+      "object": "SCREEN_Monitor02",
+      "room": "Control",
+      "purpose": "CCTV and chapter status",
+      "face": "Front",
+      "position_m": [
+        18.83,
+        3.408,
+        1.232
+      ],
+      "size_m": [
+        0.53,
+        0.308
+      ]
+    },
+    {
+      "object": "SCREEN_Monitor03",
+      "room": "Control",
+      "purpose": "CCTV and chapter status",
+      "face": "Front",
+      "position_m": [
+        21.74,
+        3.408,
+        1.232
+      ],
+      "size_m": [
+        0.53,
+        0.308
+      ]
+    },
+    {
+      "object": "SCREEN_Monitor04",
+      "room": "Control",
+      "purpose": "CCTV and chapter status",
+      "face": "Front",
+      "position_m": [
+        22.88,
+        3.408,
+        1.232
+      ],
+      "size_m": [
+        0.53,
+        0.308
+      ]
+    },
+    {
+      "object": "SCREEN_Monitor05",
+      "room": "Control",
+      "purpose": "CCTV and chapter status",
+      "face": "Front",
+      "position_m": [
+        25.69,
+        3.408,
+        1.232
+      ],
+      "size_m": [
+        0.53,
+        0.308
+      ]
+    },
+    {
+      "object": "SCREEN_Monitor06",
+      "room": "Control",
+      "purpose": "CCTV and chapter status",
+      "face": "Front",
+      "position_m": [
+        26.83,
+        3.408,
+        1.232
+      ],
+      "size_m": [
+        0.53,
+        0.308
+      ]
+    },
+    {
+      "object": "SCREEN_TrainingCRT",
+      "room": "Training",
+      "purpose": "Practice verification",
+      "face": "Front",
+      "position_m": [
+        -27.85,
+        -20.328,
+        1.182
+      ],
+      "size_m": [
+        0.53,
+        0.308
+      ]
+    }
+  ]
+}

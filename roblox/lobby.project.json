@@ -1,0 +1,31 @@
+{
+  "name": "NOX-Night-Shift-Terminal",
+  "servePlaceIds": [99651524946277],
+  "tree": {
+    "$className": "DataModel",
+    "$ignoreUnknownInstances": true,
+    "MaterialService": {
+      "$ignoreUnknownInstances": true,
+      "NOXMaterialVariants": { "$path": "graphics/NOXMaterialVariants.rbxmx" }
+    },
+    "ReplicatedStorage": {
+      "$ignoreUnknownInstances": true,
+      "NOXShared": { "$path": "shared" }
+    },
+    "ServerScriptService": {
+      "$ignoreUnknownInstances": true,
+      "NOXLobby": { "$path": "lobby/server" }
+    },
+    "ServerStorage": {
+      "$ignoreUnknownInstances": true,
+      "NOXSavana": { "$path": "import_ready/NOX_SAVANA_TEMPLATE.rbxmx" }
+    },
+    "StarterPlayer": {
+      "$ignoreUnknownInstances": true,
+      "StarterPlayerScripts": {
+        "$ignoreUnknownInstances": true,
+        "NOXLobby": { "$path": "lobby/client" }
+      }
+    }
+  }
+}

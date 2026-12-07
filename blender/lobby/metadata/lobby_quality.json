@@ -1,0 +1,143 @@
+{
+  "objects": 587,
+  "unique_meshes": 144,
+  "triangles_unique": 52814,
+  "triangles_with_instances": 133802,
+  "materials": 26,
+  "anchor_count": 73,
+  "camera_count": 18,
+  "screens": 15,
+  "missing_textures": [],
+  "external_libraries": [],
+  "emissive_materials": [],
+  "largest_meshes": [
+    [
+      "SM_MainEntrance_CanopyAndSecurityFence",
+      5452
+    ],
+    [
+      "SM_Roof_CladdingAndPlant",
+      2040
+    ],
+    [
+      "SM_LockerBank_BenchesAndMirror",
+      1792
+    ],
+    [
+      "SM_Bay01_Tracks_RailsAndCargo",
+      1704
+    ],
+    [
+      "SM_Bay02_Tracks_RailsAndCargo",
+      1704
+    ],
+    [
+      "SM_Dispatch_MonitoringStations",
+      1704
+    ],
+    [
+      "SM_Bay03_Tracks_RailsAndCargo",
+      1704
+    ],
+    [
+      "SM_Bay04_Tracks_RailsAndCargo",
+      1704
+    ],
+    [
+      "SM_Ceiling_PracticalFixtures",
+      1560
+    ],
+    [
+      "SM_Dispatch_MarkingsPipesAndSigns",
+      1352
+    ]
+  ],
+  "clearance": [
+    {
+      "path": "Public entrance",
+      "rays": 12,
+      "hits": []
+    },
+    {
+      "path": "Reception to dispatch",
+      "rays": 12,
+      "hits": []
+    },
+    {
+      "path": "Supply door",
+      "rays": 12,
+      "hits": []
+    },
+    {
+      "path": "Locker door",
+      "rays": 12,
+      "hits": []
+    },
+    {
+      "path": "Archive door",
+      "rays": 12,
+      "hits": []
+    },
+    {
+      "path": "Control door",
+      "rays": 12,
+      "hits": []
+    },
+    {
+      "path": "Training door",
+      "rays": 12,
+      "hits": []
+    },
+    {
+      "path": "Wide aisle to Bay 01",
+      "rays": 12,
+      "hits": []
+    },
+    {
+      "path": "Wide aisle to Bay 04",
+      "rays": 12,
+      "hits": []
+    },
+    {
+      "path": "Bay 01 pedestrian gate",
+      "rays": 12,
+      "hits": []
+    },
+    {
+      "path": "Bay 01 departure",
+      "rays": 12,
+      "hits": []
+    },
+    {
+      "path": "Bay 02 pedestrian gate",
+      "rays": 12,
+      "hits": []
+    },
+    {
+      "path": "Bay 02 departure",
+      "rays": 12,
+      "hits": []
+    },
+    {
+      "path": "Bay 03 pedestrian gate",
+      "rays": 12,
+      "hits": []
+    },
+    {
+      "path": "Bay 03 departure",
+      "rays": 12,
+      "hits": []
+    },
+    {
+      "path": "Bay 04 pedestrian gate",
+      "rays": 12,
+      "hits": []
+    },
+    {
+      "path": "Bay 04 departure",
+      "rays": 12,
+      "hits": []
+    }
+  ],
+  "coplanar_floor_surfaces_checked": 13
+}

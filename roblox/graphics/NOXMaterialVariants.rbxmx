@@ -1,0 +1,148 @@
+<roblox version="4">
+<Item class="Folder">
+  <Properties><string name="Name">NOXMaterialVariants</string></Properties>
+  <Item class="MaterialVariant">
+    <Properties>
+      <string name="Name">NOX_Concrete_SmoothPlastic</string>
+      <token name="BaseMaterial">272</token>
+      <float name="StudsPerTile">9</float>
+      <Content name="ColorMap"><url>rbxassetid://118501346536831</url></Content>
+      <Content name="NormalMap"><url>rbxassetid://76499696408196</url></Content>
+      <Content name="RoughnessMap"><url>rbxassetid://93244628652981</url></Content>
+    </Properties>
+  </Item>
+  <Item class="MaterialVariant">
+    <Properties>
+      <string name="Name">NOX_Concrete_Concrete</string>
+      <token name="BaseMaterial">816</token>
+      <float name="StudsPerTile">9</float>
+      <Content name="ColorMap"><url>rbxassetid://118501346536831</url></Content>
+      <Content name="NormalMap"><url>rbxassetid://76499696408196</url></Content>
+      <Content name="RoughnessMap"><url>rbxassetid://93244628652981</url></Content>
+    </Properties>
+  </Item>
+  <Item class="MaterialVariant">
+    <Properties>
+      <string name="Name">NOX_Steel_SmoothPlastic</string>
+      <token name="BaseMaterial">272</token>
+      <float name="StudsPerTile">5</float>
+      <Content name="ColorMap"><url>rbxassetid://131975045652227</url></Content>
+      <Content name="NormalMap"><url>rbxassetid://92468389916970</url></Content>
+      <Content name="RoughnessMap"><url>rbxassetid://139660072584564</url></Content>
+      <Content name="MetalnessMap"><url>rbxassetid://132797767260905</url></Content>
+    </Properties>
+  </Item>
+  <Item class="MaterialVariant">
+    <Properties>
+      <string name="Name">NOX_Steel_Metal</string>
+      <token name="BaseMaterial">1088</token>
+      <float name="StudsPerTile">5</float>
+      <Content name="ColorMap"><url>rbxassetid://131975045652227</url></Content>
+      <Content name="NormalMap"><url>rbxassetid://92468389916970</url></Content>
+      <Content name="RoughnessMap"><url>rbxassetid://139660072584564</url></Content>
+      <Content name="MetalnessMap"><url>rbxassetid://132797767260905</url></Content>
+    </Properties>
+  </Item>
+  <Item class="MaterialVariant">
+    <Properties>
+      <string name="Name">NOX_Steel_DiamondPlate</string>
+      <token name="BaseMaterial">1056</token>
+      <float name="StudsPerTile">5</float>
+      <Content name="ColorMap"><url>rbxassetid://131975045652227</url></Content>
+      <Content name="NormalMap"><url>rbxassetid://92468389916970</url></Content>
+      <Content name="RoughnessMap"><url>rbxassetid://139660072584564</url></Content>
+      <Content name="MetalnessMap"><url>rbxassetid://132797767260905</url></Content>
+    </Properties>
+  </Item>
+  <Item class="MaterialVariant">
+    <Properties>
+      <string name="Name">NOX_VanPaint_SmoothPlastic</string>
+      <token name="BaseMaterial">272</token>
+      <float name="StudsPerTile">4</float>
+      <Content name="ColorMap"><url>rbxassetid://123742648058593</url></Content>
+      <Content name="NormalMap"><url>rbxassetid://129499682516627</url></Content>
+      <Content name="RoughnessMap"><url>rbxassetid://91882731143384</url></Content>
+    </Properties>
+  </Item>
+  <Item class="MaterialVariant">
+    <Properties>
+      <string name="Name">NOX_Rubber_Metal</string>
+      <token name="BaseMaterial">1088</token>
+      <float name="StudsPerTile">3</float>
+      <Content name="ColorMap"><url>rbxassetid://94751162323871</url></Content>
+      <Content name="NormalMap"><url>rbxassetid://74891280416833</url></Content>
+      <Content name="RoughnessMap"><url>rbxassetid://91401563466838</url></Content>
+    </Properties>
+  </Item>
+  <Item class="MaterialVariant">
+    <Properties>
+      <string name="Name">NOX_Rubber_SmoothPlastic</string>
+      <token name="BaseMaterial">272</token>
+      <float name="StudsPerTile">3</float>
+      <Content name="ColorMap"><url>rbxassetid://94751162323871</url></Content>
+      <Content name="NormalMap"><url>rbxassetid://74891280416833</url></Content>
+      <Content name="RoughnessMap"><url>rbxassetid://91401563466838</url></Content>
+    </Properties>
+  </Item>
+  <Item class="MaterialVariant">
+    <Properties>
+      <string name="Name">NOX_Asphalt_SmoothPlastic</string>
+      <token name="BaseMaterial">272</token>
+      <float name="StudsPerTile">15</float>
+      <Content name="ColorMap"><url>rbxassetid://120354996250090</url></Content>
+      <Content name="NormalMap"><url>rbxassetid://134512834952487</url></Content>
+      <Content name="RoughnessMap"><url>rbxassetid://94956632985112</url></Content>
+    </Properties>
+  </Item>
+  <Item class="MaterialVariant">
+    <Properties>
+      <string name="Name">NOX_Asphalt_Asphalt</string>
+      <token name="BaseMaterial">1376</token>
+      <float name="StudsPerTile">15</float>
+      <Content name="ColorMap"><url>rbxassetid://120354996250090</url></Content>
+      <Content name="NormalMap"><url>rbxassetid://134512834952487</url></Content>
+      <Content name="RoughnessMap"><url>rbxassetid://94956632985112</url></Content>
+    </Properties>
+  </Item>
+  <Item class="MaterialVariant">
+    <Properties>
+      <string name="Name">NOX_Asphalt_Pavement</string>
+      <token name="BaseMaterial">836</token>
+      <float name="StudsPerTile">15</float>
+      <Content name="ColorMap"><url>rbxassetid://120354996250090</url></Content>
+      <Content name="NormalMap"><url>rbxassetid://134512834952487</url></Content>
+      <Content name="RoughnessMap"><url>rbxassetid://94956632985112</url></Content>
+    </Properties>
+  </Item>
+  <Item class="MaterialVariant">
+    <Properties>
+      <string name="Name">NOX_Timber_SmoothPlastic</string>
+      <token name="BaseMaterial">272</token>
+      <float name="StudsPerTile">5</float>
+      <Content name="ColorMap"><url>rbxassetid://81722786222486</url></Content>
+      <Content name="NormalMap"><url>rbxassetid://127546647614741</url></Content>
+      <Content name="RoughnessMap"><url>rbxassetid://76815662904676</url></Content>
+    </Properties>
+  </Item>
+  <Item class="MaterialVariant">
+    <Properties>
+      <string name="Name">NOX_Timber_Wood</string>
+      <token name="BaseMaterial">512</token>
+      <float name="StudsPerTile">5</float>
+      <Content name="ColorMap"><url>rbxassetid://81722786222486</url></Content>
+      <Content name="NormalMap"><url>rbxassetid://127546647614741</url></Content>
+      <Content name="RoughnessMap"><url>rbxassetid://76815662904676</url></Content>
+    </Properties>
+  </Item>
+  <Item class="MaterialVariant">
+    <Properties>
+      <string name="Name">NOX_Timber_WoodPlanks</string>
+      <token name="BaseMaterial">528</token>
+      <float name="StudsPerTile">5</float>
+      <Content name="ColorMap"><url>rbxassetid://81722786222486</url></Content>
+      <Content name="NormalMap"><url>rbxassetid://127546647614741</url></Content>
+      <Content name="RoughnessMap"><url>rbxassetid://76815662904676</url></Content>
+    </Properties>
+  </Item>
+</Item>
+</roblox>
